@@ -99,6 +99,13 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.info(
+    "⏳ **Aguarde o carregamento.** Este painel roda em um servidor gratuito, que "
+    "fica em repouso quando ninguém acessa. A primeira abertura pode levar cerca de "
+    "1 minuto; depois disso, as telas respondem rápido.",
+    icon=None,
+)
+
 # ---------- KPIs ----------
 total_aprov = sum(r["valor_aprovado"] for r in cap_o)
 decididas = sum(r["decididas"] for r in cap_o)
