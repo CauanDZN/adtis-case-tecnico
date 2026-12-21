@@ -215,7 +215,7 @@ with tab5:
         col_fatos, col_texto = st.columns([1, 1])
         with col_fatos:
             st.markdown("**1 · Fatos enviados ao modelo**")
-            st.code(B.monta_prompt(oportunidade), language="json")
+            st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
         with col_texto:
             st.markdown("**2 · Rascunho**")
             if st.button("Gerar convite com IA agora", disabled=not chave_ok):
