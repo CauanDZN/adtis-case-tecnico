@@ -1,0 +1,104 @@
+:root {
+  --navy: #07384f;
+  --teal: #0f8a6a;
+  --ink: #1d2f33;
+  --muted: #5b7478;
+  --line: #e5ecec;
+  --bg: #f5f8f8;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+h1, h2, h3 { color: var(--navy); margin: 0 0 12px; }
+h2 { font-size: 1.5rem; margin-top: 8px; }
+h3 { font-size: 1rem; margin: 18px 0 8px; }
+code { background: #eef4f4; padding: 1px 6px; border-radius: 6px; }
+
+.pagina { max-width: 1280px; margin: 0 auto; padding: 24px 28px 40px; }
+
+.topo { display: flex; align-items: center; gap: 28px; margin-bottom: 18px; }
+.logo { width: 220px; height: auto; padding: 6px 10px; flex-shrink: 0; }
+.hero h1 { font-size: 2rem; }
+.hero p { margin: 0; color: var(--muted); }
+
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.kpi {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 16px 18px; border-top: 4px solid var(--teal);
+}
+.kpi .rotulo { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.kpi .valor { color: var(--navy); font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
+
+.abas, .subabas { display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.subabas { border: none; }
+.aba, .subaba {
+  background: none; border: none; padding: 10px 14px; cursor: pointer;
+  color: var(--muted); font-size: .95rem; border-bottom: 3px solid transparent;
+}
+.aba.ativa, .subaba.ativa { color: var(--navy); border-bottom-color: var(--teal); font-weight: 600; }
+.subaba { border-radius: 999px; border: 1px solid var(--line); padding: 6px 14px; }
+.subaba.ativa { background: var(--navy); color: #fff; border-color: var(--navy); border-bottom-color: var(--navy); }
+
+.conteudo { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; min-height: 420px; }
+.duas { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+.nota { color: var(--muted); font-size: .9rem; margin: 6px 0 12px; }
+
+.grafico { width: 100%; }
+
+.tabela-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.tabela { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.tabela th {
+  background: #f1f7f6; color: var(--navy); text-align: left; padding: 10px 12px;
+  position: sticky; top: 0; border-bottom: 1px solid var(--line);
+}
+.tabela td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tabela tr:last-child td { border-bottom: none; }
+.tabela td.num { text-align: right; white-space: nowrap; }
+
+.filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line);
+  border-radius: 999px; padding: 4px 10px; font-size: .85rem; cursor: pointer;
+}
+.botao {
+  background: var(--navy); color: #fff; border: none; border-radius: 10px;
+  padding: 9px 16px; cursor: pointer; font-size: .9rem;
+}
+.botao:disabled { background: #9db3b8; cursor: default; }
+.entrada, select {
+  border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: .95rem;
+  width: 100%; background: #fff;
+}
+.linha-pergunta { display: flex; gap: 10px; margin: 8px 0 14px; }
+.controle { display: block; margin: 12px 0; color: var(--ink); }
+.controle input[type="range"] { width: 100%; margin-top: 8px; accent-color: var(--teal); }
+
+.cartao-texto {
+  background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--teal);
+  border-radius: 12px; padding: 18px 22px; line-height: 1.6;
+}
+.cartao-texto p { margin: 0 0 8px; }
+.cartao-texto.destaque { border-left-color: var(--navy); font-size: 1.02rem; line-height: 1.7; }
+.lista-dados { padding-left: 18px; line-height: 1.8; }
+
+.aviso {
+  background: #eef6f4; border: 1px solid #cfe5df; border-radius: 10px;
+  padding: 10px 14px; color: var(--ink); margin: 10px 0;
+}
+.aviso.erro { background: #fff3f1; border-color: #f2c7bf; }
+
+.rodape { color: var(--muted); font-size: .8rem; text-align: center; margin-top: 24px; }
+
+@media (max-width: 900px) {
+  .kpis, .trio { grid-template-columns: 1fr 1fr; }
+  .duas { grid-template-columns: 1fr; }
+  .topo { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .pagina { padding: 16px; }
+}
