@@ -27,7 +27,7 @@ Boa tarde,
 
 Tenho algumas dúvidas para registrar premissas no README, sem alterar o enunciado:
 
-1. **Indeferida:** devo tratar "Indeferida" como reprovada no cálculo da taxa de aprovação? Assumi que sim, com registro no README.
+1. **Indeferida:** a taxa de aprovação deve considerar "Indeferida" no denominador? Assumi que não: a taxa segue a fórmula do enunciado (aprovadas ÷ (aprovadas + reprovadas)), e as indeferidas ficam fora, com registro no README.
 2. **TRL ausente ou fora da escala 1–9** (há 4 casos ausentes e 2 com valor 12): assumi que a startup não é elegível a editais com faixa de TRL. Está correto?
 3. **Datas:** assumi o formato dd/mm/aaaa para as datas que aparecem assim. Confirmam?
 4. **Propostas repetidas:** há 3 registros idênticos (PA0058, PA0063 e PA0109). Assumi que devem ser contados uma vez. Confirmam?
@@ -46,9 +46,9 @@ Boa tarde,
 
 Segue a entrega do case técnico para Coordenador(a) de Inovação, Dados e Produtos Digitais, em um único e-mail, com os quatro itens:
 
-1. **Código e banco de dados (Parte 1):** [link do repositório ou arquivo .zip anexado]
+1. **Código e banco de dados (Parte 1):** arquivo .zip anexado, com o código, o banco `db/adtis.sqlite`, as saídas e o README.
 2. **README** com relatório de qualidade, modelo de dados e instruções de execução: dentro do repositório ou do .zip.
-3. **Painel (Parte 2):** [link público] e capturas de tela em anexo (3 a 5). Há duas versões do mesmo painel, com os mesmos números: Streamlit (https://adtis-case-tecnico.onrender.com/, a primeira abertura pode levar cerca de 1 minuto) e React (https://adtis-teste-tecnico.vercel.app/). Na aba "5 · IA", é possível gerar um convite novo e fazer perguntas em português ao vivo.
+3. **Painel (Parte 2):** [link público] e capturas de tela em anexo (3 a 5). Há duas versões do mesmo painel, com os mesmos números: React (https://adtis-teste-tecnico.vercel.app/, versão principal) e Streamlit (https://adtis-case-tecnico.onrender.com/, como alternativa; a primeira abertura pode levar cerca de 1 minuto). Na aba "5 · IA", é possível gerar um convite novo e fazer perguntas em português ao vivo.
 4. **Proposta de produto (Parte 3):** PDF com 6 slides em anexo.
 
 Fico à disposição para a apresentação, se a banca julgar necessário.
