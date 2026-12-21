@@ -20,7 +20,10 @@ st.set_page_config(page_title="Radar DISEC · ADTIS", page_icon=None, layout="wi
 st.markdown(
     """
     <style>
-    .block-container {padding-top: 2rem; padding-bottom: 3rem; max-width: 1280px;}
+    [data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"] {display: none !important;}
+    .block-container {padding-top: 2.5rem; padding-bottom: 3rem; max-width: 1280px;}
+    [data-testid="stImage"] {padding: 14px 18px 6px 18px; overflow: visible;}
+    [data-testid="stImage"] img {margin: 0; overflow: visible;}
     .hero {
         background: linear-gradient(120deg, #07384f 0%, #0b5b6e 55%, #0f8a6a 100%);
         border-radius: 18px; padding: 28px 32px; margin-bottom: 18px; color: #fff;
@@ -189,58 +192,92 @@ with tab4:
 
 # ---------- 5. Bônus IA ----------
 with tab5:
-    st.subheader("Bônus: convites gerados com IA")
+    st.subheader("IA: convite personalizado para cada oportunidade")
     st.markdown(
-        "Fluxo: **fatos do edital e da startup** → **prompt** (sem e-mail nem CNPJ) → "
-        "**Gemini** gera o rascunho → **conferência automática** (cita o edital e o valor máximo). "
-        "Um humano revisa antes de qualquer envio."
+        "A IA escreve o **primeiro rascunho** do convite que a equipe enviaria a uma startup para um "
+        "edital aberto. Ela usa só os dados do edital e da startup, e uma pessoa revisa antes de qualquer envio."
     )
+
+    passos = st.columns(3)
+    passos[0].markdown(
+        "**1 · Reúne os fatos**\n\nEdital, órgão, valor máximo, prazo e perfil da startup. "
+        "E-mail e CNPJ ficam de fora."
+    )
+    passos[1].markdown(
+        "**2 · A IA escreve**\n\nO modelo Gemini redige um texto curto, formal, em português, "
+        "sem inventar prazos ou valores."
+    )
+    passos[2].markdown(
+        "**3 · Conferência e revisão**\n\nO sistema confere se o texto cita o edital e o valor. "
+        "Quem decide o envio é uma pessoa da equipe."
+    )
+
     chave_ok = bool(os.environ.get("GEMINI_API_KEY"))
-    if chave_ok:
-        st.success("Chave da API configurada: é possível gerar um convite novo ao vivo.")
-    else:
-        st.info("Chave da API não configurada neste ambiente. Os convites abaixo foram gerados "
-                "antes com o Gemini (ver cabeçalho de cada um).")
 
     if df_op.empty:
-        st.info("Sem oportunidades abertas para gerar convites.")
+        st.info("Não há oportunidades abertas para gerar convites.")
     else:
         top = df_op.sort_values("prioridade").head(30).copy()
         rotulos = {
             f"{r.prioridade:03d} · {r.nome_startup} → {r.id_edital}": r._asdict()
             for r in top.itertuples(index=False)
         }
-        escolha = st.selectbox("Escolha uma oportunidade (ordem de prioridade)", list(rotulos))
+        escolha = st.selectbox("Escolha uma startup e um edital (ordem de prioridade)", list(rotulos))
         oportunidade = {k: (v.item() if hasattr(v, "item") else v) for k, v in rotulos[escolha].items()}
 
-        col_fatos, col_texto = st.columns([1, 1])
-        with col_fatos:
-            st.markdown("**1 · Fatos enviados ao modelo**")
-            st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
-        with col_texto:
-            st.markdown("**2 · Rascunho**")
-            if st.button("Gerar convite com IA agora", disabled=not chave_ok):
-                with st.spinner("Gerando com o Gemini..."):
+        arquivos = sorted((RAIZ / "outputs" / "convites").glob(
+            f"*_{oportunidade['id_edital']}_{oportunidade['id_startup']}.md"))
+        texto_pronto = None
+        if arquivos:
+            linhas = [l for l in arquivos[0].read_text(encoding="utf-8").splitlines() if not l.startswith("<!--")]
+            texto_pronto = "\n".join(linhas).strip()
+
+        col_convite, col_dados = st.columns([3, 2])
+        with col_convite:
+            st.markdown("#### Rascunho do convite")
+            if st.button("Gerar um novo rascunho com IA", disabled=not chave_ok):
+                with st.spinner("A IA está escrevendo o convite..."):
                     texto, origem = B.chama_modelo(B.monta_prompt(oportunidade))
                 if texto:
-                    ok = B.confere(texto, oportunidade)
-                    st.caption(f"origem: {origem} · verificação: {'ok' if ok else 'revisar'}")
-                    st.write(texto)
+                    texto_pronto = texto
+                    st.success("Rascunho novo gerado. Revise antes de usar.")
                 else:
-                    st.warning(f"Não foi possível gerar agora: {origem}")
-            else:
-                arquivos = sorted((RAIZ / "outputs" / "convites").glob(f"*_{oportunidade['id_edital']}_{oportunidade['id_startup']}.md"))
-                if arquivos:
-                    conteudo = arquivos[0].read_text(encoding="utf-8")
-                    linhas = [l for l in conteudo.splitlines() if not l.startswith("<!--")]
-                    st.caption(f"Arquivo: outputs/convites/{arquivos[0].name}")
-                    st.write("\n".join(linhas).strip())
-                else:
-                    st.caption("Ainda não há convite gerado para esta combinação. Use o botão ao lado (com chave configurada).")
+                    st.warning(f"Não foi possível gerar agora ({origem}). Mostrando o rascunho salvo.")
 
-        st.caption("Premissas: o modelo só recebe fatos do edital e da startup; a instrução pede tom "
-                   "formal, até 120 palavras e uma pergunta de interesse no fim. Os rascunhos ainda "
-                   "passam por revisão humana.")
+            if texto_pronto:
+                st.markdown(
+                    f"<div style='background:#fff;border:1px solid #e5ecec;border-left:5px solid #0f8a6a;"
+                    f"border-radius:12px;padding:18px 22px;line-height:1.6;color:#1d2f33;'>"
+                    f"{texto_pronto.replace(chr(10), '<br>')}</div>",
+                    unsafe_allow_html=True,
+                )
+                if B.confere(texto_pronto, oportunidade):
+                    st.caption("⚠ Revise: o texto pode não citar o edital ou o valor máximo.")
+                else:
+                    st.caption("✔ O texto cita o edital e o valor máximo do projeto.")
+            else:
+                st.info("Ainda não há rascunho para esta escolha. Com a chave da API configurada, "
+                        "clique em gerar.")
+
+        with col_dados:
+            st.markdown("#### O que a IA recebeu")
+            st.markdown(
+                f"- **Startup:** {oportunidade['nome_startup']}\n"
+                f"- **Segmento:** {oportunidade['segmento']} · **Estágio:** {oportunidade['estagio']} · "
+                f"**TRL {oportunidade['trl']}**\n"
+                f"- **Edital:** {oportunidade['id_edital']} · {oportunidade['nome_edital']}\n"
+                f"- **Órgão:** {oportunidade['orgao']}\n"
+                f"- **Valor máximo:** {B.formata_valor(oportunidade['valor_maximo_projeto'])}\n"
+                f"- **Prazo:** faltam {int(oportunidade['dias_ate_encerramento'])} dias"
+            )
+            with st.expander("Ver o texto enviado ao modelo"):
+                st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
+
+        if not chave_ok:
+            st.caption("Esta versão publicada mostra rascunhos já gerados. Para gerar um novo, "
+                       "é preciso configurar a chave da API.")
+        st.caption("Regras do modelo: tom formal, até 120 palavras, sem inventar dados e terminando "
+                   "com uma pergunta sobre o interesse da startup.")
 
 st.markdown(
     '<div class="rodape">Radar DISEC · case técnico ADTIS · '
