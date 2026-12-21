@@ -13,7 +13,30 @@ RAIZ = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
 import analise as A  # noqa: E402
 
-st.set_page_config(page_title="DISEC · Painel de decisão", layout="wide")
+st.set_page_config(page_title="Radar DISEC · Fomento", page_icon="🧭", layout="wide")
+
+st.markdown(
+    """
+    <style>
+    .block-container {padding-top: 2rem; padding-bottom: 3rem; max-width: 1280px;}
+    .hero {
+        background: linear-gradient(135deg, #0e3b43 0%, #1f7a7a 60%, #4fb3a9 100%);
+        border-radius: 18px; padding: 28px 32px; margin-bottom: 18px; color: #fff;
+    }
+    .hero h1 {color: #fff; margin: 0 0 6px 0; font-size: 2.1rem; letter-spacing: -0.5px;}
+    .hero p {margin: 0; opacity: .9; font-size: 0.98rem;}
+    .kpi {
+        background: #ffffff; border: 1px solid #e5ecec; border-radius: 14px;
+        padding: 16px 18px; box-shadow: 0 1px 3px rgba(14,59,67,.06);
+    }
+    .kpi .rotulo {font-size: .78rem; text-transform: uppercase; letter-spacing: .6px; color: #5b7478;}
+    .kpi .valor {font-size: 1.7rem; font-weight: 700; color: #0e3b43; margin-top: 4px;}
+    .secao-titulo {font-size: 1.25rem; font-weight: 700; color: #0e3b43; margin: 6px 0 4px 0;}
+    .rodape {color: #6b7f82; font-size: .8rem; margin-top: 28px; text-align: center;}
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 COL_CAPTACAO = {
     "nome": "Órgão de fomento",
@@ -58,18 +81,34 @@ cap_o = A.captacao(parts, editais, "orgao")
 cap_e = A.captacao(parts, editais, "edital")
 opps = A.oportunidades(startups, editais, parts, ref)
 
-st.title("DISEC · Painel de decisão de fomento")
-st.caption(f"Data de referência: {A.DATA_REF} · dados fictícios do case")
+st.markdown(
+    f"""
+    <div class="hero">
+        <h1>Radar DISEC · Painel de fomento</h1>
+        <p>Onde estão as startups, quanto já foi captado e quais editais abertos
+        valem a pena agora. Data de referência: {A.DATA_REF} · dados fictícios do case.</p>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 # ---------- KPIs ----------
 total_aprov = sum(r["valor_aprovado"] for r in cap_o)
 decididas = sum(r["decididas"] for r in cap_o)
 aprovadas = sum(r["aprovadas"] for r in cap_o)
-c1, c2, c3, c4 = st.columns(4)
-c1.metric("Startups únicas", len(startups))
-c2.metric("Recurso aprovado", f"R$ {total_aprov:,.0f}".replace(",", "."))
-c3.metric("Taxa geral de aprovação", f"{aprovadas / decididas:.1%}" if decididas else "—")
-c4.metric("Oportunidades abertas", len(opps))
+kpis = [
+    ("Startups únicas", f"{len(startups)}"),
+    ("Recurso aprovado", f"R$ {total_aprov:,.0f}".replace(",", ".")),
+    ("Taxa geral de aprovação", f"{aprovadas / decididas:.1%}" if decididas else "—"),
+    ("Oportunidades abertas", f"{len(opps)}"),
+]
+for col, (rotulo, valor) in zip(st.columns(4), kpis):
+    col.markdown(
+        f'<div class="kpi"><div class="rotulo">{rotulo}</div>'
+        f'<div class="valor">{valor}</div></div>',
+        unsafe_allow_html=True,
+    )
+st.write("")
 
 tab1, tab2, tab3, tab4 = st.tabs(["1 · Perfil", "2 · Captação", "3 · Oportunidades", "4 · Simulação"])
 
@@ -142,3 +181,9 @@ with tab4:
     st.line_chart(curva[["recurso_esperado_com_mentoria"]])
     st.caption("Premissas: taxa de base do edital (com pelo menos 5 decisões; senão do órgão ou geral); "
                "valor médio aprovado do edital como valor por proposta; teto de 100% na taxa.")
+
+st.markdown(
+    '<div class="rodape">Radar DISEC · case técnico ADTIS · '
+    'dados fictícios; premissas no README</div>',
+    unsafe_allow_html=True,
+)
