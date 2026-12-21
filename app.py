@@ -343,6 +343,10 @@ with tab5:
             if resultado:
                 st.dataframe(pd.DataFrame(resultado).head(50), hide_index=True)
                 st.caption(f"{len(resultado)} resultado(s).")
+            elif consulta["consulta"] == "oportunidades_com_prazo":
+                prazo_min = min(int(float(o["dias_ate_encerramento"])) for o in opps) if opps else None
+                st.info(f"Nenhuma oportunidade encerra em até {consulta['parametros']['dias']} dias. "
+                        + (f"A mais próxima encerra em {prazo_min} dias." if prazo_min is not None else ""))
             else:
                 st.info("Nenhum resultado para esta consulta.")
 
