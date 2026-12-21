@@ -197,12 +197,19 @@ import ia_recursos as IR
 PASTA_IA = RAIZ / "outputs" / "ia"
 
 
+@st.cache_data
 def le_ia(nome):
     arq = PASTA_IA / nome
     if not arq.exists():
         return []
     with open(arq, encoding="utf-8-sig", newline="") as f:
         return list(_csv.DictReader(f))
+
+
+@st.cache_data(show_spinner=False)
+def pergunta_com_ia(pergunta, segs, ids_ed):
+    """Só roda quando o usuário clica em 'Interpretar com IA'. Resultado fica em cache."""
+    return IR.interpreta_pergunta(pergunta, list(segs), list(ids_ed))
 
 
 chave_ok = bool(os.environ.get("GEMINI_API_KEY"))
@@ -216,11 +223,13 @@ with tab5:
         st.caption("Esta versão publicada mostra os resultados já gerados. "
                    "As perguntas funcionam sem chave, com interpretação local.")
 
-    t_conv, t_res, t_perg, t_prio, t_padr, t_dup = st.tabs(
-        ["Convites", "Resumo", "Perguntas", "Prioridade", "Padronização", "Duplicatas"])
+    # Só a seção escolhida é montada: evita carregar as seis de uma vez.
+    secao = st.radio(
+        "Seção", ["Convites", "Resumo", "Perguntas", "Prioridade", "Padronização", "Duplicatas"],
+        horizontal=True, label_visibility="collapsed", key="ia_secao")
 
     # --- Convites (bônus original) ---
-    with t_conv:
+    if secao == "Convites":
         st.markdown(
             "**Convite personalizado por oportunidade.** A IA escreve o primeiro rascunho para a startup. "
             "Ela recebe só os dados do edital e da startup (sem e-mail nem CNPJ). Uma pessoa revisa antes do envio."
@@ -279,7 +288,7 @@ with tab5:
                     st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
 
     # --- Resumo executivo ---
-    with t_res:
+    if secao == "Resumo":
         st.markdown(
             "**Resumo para a diretoria.** A IA lê os indicadores do painel e escreve 4 a 5 frases. "
             "Cada número do texto é conferido contra os indicadores antes de aparecer."
@@ -297,7 +306,7 @@ with tab5:
             st.info("Resumo ainda não gerado.")
 
     # --- Perguntas em linguagem natural ---
-    with t_perg:
+    if secao == "Perguntas":
         st.markdown(
             "**Pergunte em português.** A IA escolhe uma consulta de uma lista fechada. "
             "Ela não escreve SQL nem mexe nos dados. Sem chave, a pergunta é interpretada por regras simples."
@@ -309,8 +318,13 @@ with tab5:
         if pergunta.strip():
             segs = sorted({s["segmento"] for s in startups.values()})
             ids_ed = sorted(editais)
-            if chave_ok:
-                consulta = IR.interpreta_pergunta(pergunta, segs, ids_ed)
+            pedir_ia = st.button("Interpretar com IA", disabled=not chave_ok, key="perg_ia")
+            if pedir_ia and chave_ok:
+                st.session_state["perg_ia_texto"] = pergunta
+            usar_ia = chave_ok and st.session_state.get("perg_ia_texto") == pergunta
+            if usar_ia:
+                with st.spinner("A IA está interpretando a pergunta..."):
+                    consulta = pergunta_com_ia(pergunta, tuple(segs), tuple(ids_ed))
             else:
                 consulta = {**IR.interpreta_offline(pergunta, segs), "origem": "regras locais"}
             lista_op = [dict(o) for o in opps]
@@ -333,7 +347,7 @@ with tab5:
                 st.info("Nenhum resultado para esta consulta.")
 
     # --- Justificativa da prioridade ---
-    with t_prio:
+    if secao == "Prioridade":
         st.markdown(
             "**Por que cada oportunidade está nesta posição.** A IA escreve uma frase por oportunidade, "
             "usando só os fatos do ranking. Os números são conferidos."
@@ -346,7 +360,7 @@ with tab5:
             st.info("Justificativas ainda não geradas.")
 
     # --- Padronização ---
-    with t_padr:
+    if secao == "Padronização":
         st.markdown(
             "**Padronização de textos.** A IA agrupa grafias diferentes de segmento, município e estágio. "
             "Nada é gravado na base: cada proposta fica como **pendente** até uma pessoa aprovar."
@@ -358,7 +372,7 @@ with tab5:
             st.info("Propostas de padronização ainda não geradas.")
 
     # --- Duplicatas ---
-    with t_dup:
+    if secao == "Duplicatas":
         st.markdown(
             "**Possíveis cadastros duplicados.** A IA avalia pares com nomes parecidos. "
             "A decisão de unificar fica com a equipe, e o caso entra no relatório de qualidade."
