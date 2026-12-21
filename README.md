@@ -105,11 +105,17 @@ Script `src/bonus_ia.py`: gera um rascunho de convite personalizado para cada um
 - **Fluxo:** para cada oportunidade, o script monta um prompt só com fatos do edital e da startup (sem e-mail nem CNPJ), pede o rascunho à API e confere se o texto cita o edital e o valor máximo. O resultado vai para `outputs/convites/`, com a origem e a verificação no cabeçalho de cada arquivo.
 - **Sem chave:** o script gera um rascunho por modelo fixo (offline), marcado como tal.
 - **Chave:** `GEMINI_API_KEY` em `.env` (não versionar nem incluir no `.zip` de entrega) ou no ambiente.
-- **Exemplo de saída:** `outputs/convites/001_ED03_ST001.md`, gerado pelo `gemini-3.5-flash-lite`. Revisão humana: o rascunho diz "convita" em vez de "convida"; corrigir antes de qualquer envio.
+- **Exemplo de saída:** `outputs/convites/001_ED03_ST001.md`, gerado pelo `gemini-3.5-flash-lite`. Revisão humana feita: um erro de digitação ("convita") foi corrigido para "convida". Os rascunhos ainda precisam de leitura antes de qualquer envio.
 
 ## Uso de IA (declaração)
 
-A estrutura do código, os scripts de ETL e análise, o painel e os documentos foram escritos com apoio do assistente de IA Claude (Claude Code). As decisões de limpeza, as premissas e a leitura dos resultados precisam ser revisadas e defendidas pelo candidato na apresentação. [Ajustar esta declaração ao que for efetivamente feito.]
+Este projeto foi desenvolvido com apoio do assistente de IA Claude (Claude Code), usado para:
+
+- estruturar o código e escrever os scripts de ETL, análise e o painel Streamlit;
+- redigir e revisar os documentos (README, roteiro da proposta, rascunhos de e-mail);
+- conferir os resultados (testes de execução e capturas de tela do painel).
+
+O bônus usa a API do Gemini como recurso do próprio projeto: gera rascunhos de convite a partir de fatos do edital e da startup, sempre com conferência automática. As decisões de limpeza de dados, as premissas e a leitura dos resultados são de responsabilidade do candidato, que deve revisá-las e defendê-las na apresentação.
 
 ## Status
 

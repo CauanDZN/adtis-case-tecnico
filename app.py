@@ -15,6 +15,34 @@ import analise as A  # noqa: E402
 
 st.set_page_config(page_title="DISEC · Painel de decisão", layout="wide")
 
+COL_CAPTACAO = {
+    "nome": "Órgão de fomento",
+    "propostas": st.column_config.NumberColumn("Propostas"),
+    "aprovadas": st.column_config.NumberColumn("Aprovadas"),
+    "reprovadas": st.column_config.NumberColumn("Reprovadas"),
+    "em_analise": st.column_config.NumberColumn("Em análise"),
+    "taxa_aprovacao": st.column_config.ProgressColumn(
+        "Taxa de aprovação", format="percent", min_value=0, max_value=1),
+    "valor_aprovado": st.column_config.NumberColumn("Valor aprovado", format="R$ %.0f"),
+}
+
+COL_OPORTUNIDADES = {
+    "prioridade": st.column_config.NumberColumn("Prioridade", help="Valor máximo × taxa de referência"),
+    "id_edital": "Edital",
+    "nome_edital": "Nome do edital",
+    "id_startup": "Startup",
+    "nome_startup": "Nome da startup",
+    "segmento": "Segmento",
+    "estagio": "Estágio",
+    "trl": st.column_config.NumberColumn("TRL"),
+    "municipio": "Município",
+    "valor_esperado": st.column_config.NumberColumn("Valor esperado", format="R$ %.0f"),
+    "taxa_referencia": st.column_config.ProgressColumn(
+        "Taxa de referência", format="percent", min_value=0, max_value=1),
+    "nivel_taxa": "Nível da taxa",
+    "dias_ate_encerramento": st.column_config.NumberColumn("Dias até encerramento"),
+}
+
 
 @st.cache_data
 def dados():
@@ -70,13 +98,15 @@ with tab2:
     df_o = pd.DataFrame(cap_o)
     st.markdown("**Por órgão de fomento**")
     st.dataframe(df_o[["nome", "propostas", "aprovadas", "reprovadas", "em_analise",
-                       "taxa_aprovacao", "valor_aprovado"]], hide_index=True, width='stretch')
+                       "taxa_aprovacao", "valor_aprovado"]], hide_index=True, width='stretch',
+                 column_config=COL_CAPTACAO)
     st.bar_chart(df_o.set_index("nome")["valor_aprovado"])
 
     st.markdown("**Por edital**")
     df_e = pd.DataFrame(cap_e)[["chave", "nome", "propostas", "aprovadas", "reprovadas",
                                 "em_analise", "taxa_aprovacao", "valor_aprovado"]]
-    st.dataframe(df_e, hide_index=True, width='stretch')
+    st.dataframe(df_e, hide_index=True, width='stretch',
+                 column_config={**COL_CAPTACAO, "chave": "Edital", "nome": "Nome do edital"})
     st.caption("Taxa = aprovadas ÷ (aprovadas + reprovadas + indeferidas). 'Em análise' fica fora. "
                "Sem decisões, a taxa aparece vazia.")
 
@@ -95,7 +125,7 @@ with tab3:
         st.dataframe(mostra[["prioridade", "id_edital", "nome_edital", "id_startup", "nome_startup",
                              "segmento", "estagio", "trl", "municipio", "valor_esperado",
                              "taxa_referencia", "nivel_taxa", "dias_ate_encerramento"]],
-                     hide_index=True, width='stretch')
+                     hide_index=True, width='stretch', column_config=COL_OPORTUNIDADES)
         st.download_button("Baixar lista (CSV)", mostra.to_csv(index=False).encode("utf-8-sig"),
                            "oportunidades_filtradas.csv", "text/csv")
 
