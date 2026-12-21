@@ -318,7 +318,7 @@ function Resumo() {
 }
 
 function Perguntas() {
-  const exemplos = "oportunidades de telemedicina · o que encerra em 10 dias · startups com TRL de 4 a 6 em Fortaleza · oportunidades do ED03 · top 5 prioridades";
+  const exemplos = "oportunidades de telemedicina · o que encerra em 10 dias · o que fecha em 20 dias · startups com TRL de 4 a 6 em Fortaleza · oportunidades do ED03 · top 5 prioridades";
   const [pergunta, setPergunta] = useState("startups com TRL de 4 a 6 em Fortaleza");
   const [consultaIA, setConsultaIA] = useState(null);
   const [carregando, setCarregando] = useState(false);

@@ -318,7 +318,7 @@ with tab5:
             "**Pergunte em português.** A IA escolhe uma consulta de uma lista fechada. "
             "Ela não escreve SQL nem mexe nos dados. Sem chave, a pergunta é interpretada por regras simples."
         )
-        exemplos = ("oportunidades de telemedicina · o que encerra em 10 dias · "
+        exemplos = ("oportunidades de telemedicina · o que encerra em 10 dias · o que fecha em 20 dias · "
                     "startups com TRL de 4 a 6 em Fortaleza · oportunidades do ED03 · top 5 prioridades")
         st.caption(f"Exemplos: {exemplos}")
         pergunta = st.text_input("Sua pergunta", value="startups com TRL de 4 a 6 em Fortaleza", key="perg")

@@ -29,7 +29,7 @@ export function interpretaOffline(pergunta, segmentos, municipios = []) {
       parametros: { trl_min: nums[0], trl_max: nums[1], municipio },
     };
   }
-  if ((q.includes("encerr") || q.includes("prazo")) && nums.length) {
+  if ((q.includes("encerr") || q.includes("fech") || q.includes("prazo")) && nums.length) {
     return { consulta: "oportunidades_com_prazo", parametros: { dias: nums[0] } };
   }
   return { consulta: "top_prioridade", parametros: { n: nums.length ? nums[0] : 10 } };

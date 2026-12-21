@@ -185,7 +185,7 @@ def interpreta_offline(pergunta, segmentos):
     if "trl" in q and len(nums) >= 2:
         return {"consulta": "startups_por_faixa_trl",
                 "parametros": {"trl_min": nums[0], "trl_max": nums[1], "municipio": ""}}
-    if ("encerr" in q or "prazo" in q) and nums:
+    if ("encerr" in q or "fech" in q or "prazo" in q) and nums:
         return {"consulta": "oportunidades_com_prazo", "parametros": {"dias": nums[0]}}
     return {"consulta": "top_prioridade", "parametros": {"n": nums[0] if nums else 10}}
 
