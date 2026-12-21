@@ -123,8 +123,8 @@ O bônus usa a API do Gemini como recurso do próprio projeto: gera rascunhos de
 |---|---|
 | ETL e log de qualidade | Pronto (`python src/etl.py`) |
 | Análises e tabelas de saída | Pronto (`python src/analise.py`) |
-| Painel Streamlit | Código pronto e compilado; falta rodar localmente e publicar |
-| Capturas de tela (3 a 5) | Pendente |
-| Proposta de produto (PDF, até 6 slides) | Roteiro pronto; falta montar o PDF |
+| Painel Streamlit | Pronto e publicado em https://adtis-case-tecnico.onrender.com/ (Render, plano gratuito: a primeira abertura pode demorar) |
+| Capturas de tela (3 a 5) | Feitas a partir do painel (`outputs/capturas/`) |
+| Proposta de produto (PDF, até 6 slides) | Pronta: `docs/proposta_produto.pdf` (6 slides) |
 | Bônus de IA | Pronto (`python src/bonus_ia.py`), com exemplos gerados pelo Gemini |
-| Envio por e-mail | Pendente; prazo 24/12/2026 às 14h |
+| Envio por e-mail | Pendente; prazo 24/12/2026 às 14h. Rascunhos em `docs/emails.md` |
