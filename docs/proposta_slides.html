@@ -6,112 +6,162 @@
 <style>
   @page { size: 297mm 167mm; margin: 0; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1d2433; }
+  :root { --navy:#07384f; --teal:#0b5b6e; --green:#0f8a6a; --orange:#f5a623; --ink:#1d2433; --muted:#5b6b73; --paper:#f4f8f8; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); }
   .slide {
-    width: 297mm; height: 167mm; padding: 14mm 18mm; page-break-after: always;
-    display: flex; flex-direction: column; position: relative; overflow: hidden;
+    width: 297mm; height: 167mm; padding: 0 0 12mm 0; page-break-after: always;
+    display: flex; flex-direction: column; position: relative; overflow: hidden; background: #fff;
   }
   .slide:last-child { page-break-after: auto; }
-  .n { position: absolute; right: 14mm; bottom: 8mm; font-size: 10pt; color: #8a93a6; }
-  h1 { font-size: 26pt; margin: 0 0 4mm; color: #0b3d6b; }
+  .topo {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--navy); padding: 7mm 18mm; color: #fff;
+  }
+  .topo .kicker { color: #bfe7dc; margin: 0; }
+  .topo img { height: 15mm; }
+  .corpo { padding: 9mm 18mm 0 18mm; flex: 1; display: flex; flex-direction: column; }
+  .faixa { height: 2.2mm; background: linear-gradient(90deg, var(--green), var(--orange)); }
+  .rodape {
+    position: absolute; left: 18mm; right: 18mm; bottom: 6mm;
+    display: flex; justify-content: space-between; font-size: 9.5pt; color: var(--muted);
+  }
+  h1 { font-size: 26pt; margin: 0 0 4mm; color: var(--navy); line-height: 1.15; }
   p, li { font-size: 13.5pt; line-height: 1.45; }
   ul { margin: 0; padding-left: 6mm; }
   li { margin-bottom: 2.5mm; }
-  .kicker { font-size: 11pt; text-transform: uppercase; letter-spacing: .08em; color: #2a7ab0; margin-bottom: 2mm; }
-  .cards { display: flex; gap: 6mm; margin-top: 4mm; }
-  .card { flex: 1; background: #f1f6fb; border-radius: 3mm; padding: 5mm 6mm; }
-  .big { font-size: 30pt; font-weight: 700; color: #0b3d6b; }
-  .cap { font-size: 11pt; color: #55607a; }
-  .cover { background: #0b3d6b; color: #fff; justify-content: center; }
-  .cover h1 { color: #fff; font-size: 40pt; }
-  .cover .kicker { color: #9fd0f2; }
-  .cover p { font-size: 16pt; color: #dce9f5; }
-  .foot { font-size: 10pt; color: #8a93a6; margin-top: auto; }
+  li b { color: var(--teal); }
+  .kicker { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .08em; color: var(--green); margin-bottom: 2mm; font-weight: 700; }
+  .cards { display: flex; gap: 6mm; margin-top: 5mm; }
+  .card { flex: 1; background: var(--paper); border-left: 1.6mm solid var(--green); border-radius: 2.5mm; padding: 5mm 6mm; }
+  .card.laranja { border-left-color: var(--orange); }
+  .card.azul { border-left-color: var(--teal); }
+  .big { font-size: 28pt; font-weight: 700; color: var(--navy); }
+  .cap { font-size: 11pt; color: var(--muted); margin-top: 1mm; }
+  .destaque { background: var(--navy); color: #fff; border-radius: 3mm; padding: 4mm 6mm; margin-top: 5mm; font-size: 13pt; }
+  .destaque b { color: var(--orange); }
+  .foot { font-size: 10pt; color: var(--muted); margin-top: 3mm; }
+  .capa-topo { background: var(--navy); height: 100%; flex-direction: column; }
 </style>
 </head>
 <body>
 
 <section class="slide">
-  <div class="kicker">Radar de Fomento DISEC · 1 · Problema e usuário</div>
-  <h1>Cadastros espalhados travam a decisão de fomento</h1>
-  <ul>
-    <li>Startups e editais ficam em planilhas diferentes, com duplicados e grafias inconsistentes.</li>
-    <li>A diretoria leva dias para responder perguntas simples: quem captou, em qual edital e quem pode concorrer agora.</li>
-    <li><b>Usuários:</b> gestão da ADTIS (decisão), analistas de captação (lista de ação) e startups do DISEC (alerta de edital).</li>
-  </ul>
-  <div class="cards">
-    <div class="card"><div class="big">118 → 110</div><div class="cap">cadastros de startups após unificar duplicados</div></div>
-    <div class="card"><div class="big">50</div><div class="cap">grafias corrigidas em segmento, estágio e município</div></div>
-    <div class="card"><div class="big">164 → 155</div><div class="cap">propostas válidas após excluir órfãs e repetidas</div></div>
+  <div class="topo">
+    <div class="kicker">Radar de Fomento DISEC · 1 de 6 · Problema e usuário</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
   </div>
-  <div class="n">1</div>
-</section>
-
-<section class="slide">
-  <div class="kicker">2 · Solução e escopo do MVP</div>
-  <h1>Um radar com quatro entregas em 90 dias</h1>
-  <ul>
-    <li><b>Base única</b> de startups, editais e propostas, com validação de CNPJ, TRL e segmento.</li>
-    <li><b>Painel</b> com perfil do portfólio, captação por órgão e taxa de aprovação.</li>
-    <li><b>Lista de oportunidades</b> abertas, com prioridade explicada (valor do projeto × taxa de aprovação de referência).</li>
-    <li><b>Alerta</b> por e-mail à startup e ao analista quando um edital abre para o perfil dela.</li>
-  </ul>
-  <p class="cap" style="margin-top:4mm"><b>Fora do MVP:</b> integração com sistemas de órgãos, cobrança e portal de propostas.</p>
-  <div class="n">2</div>
-</section>
-
-<section class="slide">
-  <div class="kicker">3 · Dados e painel do case como base</div>
-  <h1>O que o case já comprova</h1>
-  <ul>
-    <li>O modelo de três tabelas (startups, editais, participações) vira o modelo de dados do produto.</li>
-    <li>As regras de elegibilidade (segmento, estágio, TRL e CNPJ) viram as regras do alerta.</li>
-    <li>A taxa de aprovação e a simulação da mentoria são o núcleo do ranking.</li>
-  </ul>
-  <div class="cards">
-    <div class="card"><div class="big">332</div><div class="cap">pares edital-startup elegíveis em 7 editais abertos em 15/01/2027</div></div>
-    <div class="card"><div class="big">R$ 4,59 mi</div><div class="cap">recurso aprovado no histórico</div></div>
-    <div class="card"><div class="big">34,6%</div><div class="cap">taxa geral de aprovação (46 de 133 decisões)</div></div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>Cadastros espalhados travam a decisão de fomento</h1>
+    <ul>
+      <li>Startups e editais ficam em planilhas diferentes, com duplicados e grafias inconsistentes.</li>
+      <li>A diretoria leva dias para responder perguntas simples: quem captou, em qual edital e quem pode concorrer agora.</li>
+      <li><b>Usuários:</b> gestão da ADTIS (decisão), analistas de captação (lista de ação) e startups do DISEC (alerta de edital).</li>
+    </ul>
+    <div class="cards">
+      <div class="card"><div class="big">118 → 110</div><div class="cap">cadastros de startups após unificar duplicados</div></div>
+      <div class="card laranja"><div class="big">164 → 155</div><div class="cap">propostas válidas após excluir órfãs e repetidas</div></div>
+      <div class="card azul"><div class="big">9 + 5</div><div class="cap">CNPJs ausentes e inválidos sinalizados para decisão</div></div>
+    </div>
   </div>
-  <div class="n">3</div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 1</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">4 · Modelo de valor para a ADTIS</div>
-  <h1>Mais recurso captado para o ecossistema</h1>
-  <ul>
-    <li><b>Valor:</b> mais startups aprovadas em fomento, reforçando a missão de transferir tecnologia para o SUS.</li>
-    <li><b>Receita (a discutir):</b> assinatura de órgãos parceiros ou do DISEC; mentoria paga pelas startups com preço ligado ao ganho esperado; ou taxa de sucesso com teto por startup.</li>
-  </ul>
-  <div class="cards">
-    <div class="card"><div class="big">+R$ 1,69 mi</div><div class="cap">recurso adicional esperado com +10 pp de aprovação nas startups com TRL 4 a 6 (196 pares)</div></div>
-    <div class="card"><div class="big">+32%</div><div class="cap">sobre a base esperada de R$ 5,30 mi, sem mentoria</div></div>
+  <div class="topo">
+    <div class="kicker">2 de 6 · Solução e escopo do MVP</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
   </div>
-  <p class="cap" style="margin-top:4mm">Premissa: taxa de base por edital (ou por órgão, se houver menos de 5 decisões) e valor médio aprovado por proposta.</p>
-  <div class="n">4</div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>Um radar com quatro entregas em 90 dias</h1>
+    <ul>
+      <li><b>Base única</b> de startups, editais e propostas, com validação de CNPJ, TRL e segmento.</li>
+      <li><b>Painel</b> com perfil do portfólio, captação por órgão e taxa de aprovação.</li>
+      <li><b>Lista de oportunidades</b> abertas, com prioridade explicada (valor do projeto × taxa de aprovação de referência).</li>
+      <li><b>Alerta</b> por e-mail à startup e ao analista quando um edital abre para o perfil dela.</li>
+    </ul>
+    <div class="destaque"><b>Fora do MVP:</b> integração com sistemas de órgãos, cobrança e portal de propostas.</div>
+  </div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 2</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">5 · Métrica principal de sucesso</div>
-  <h1>Recurso aprovado por startup ativa, por ano</h1>
-  <ul>
-    <li><b>Métrica principal:</b> recurso aprovado por startup ativa no DISEC, por ano.</li>
-    <li><b>Métricas de apoio:</b> taxa de aprovação das propostas com mentoria; tempo entre abertura do edital e submissão; percentual de cadastros válidos (CNPJ, TRL, segmento).</li>
-    <li><b>Meta sugerida em 12 meses:</b> dobrar a taxa de aprovação das propostas apoiadas, em relação à base de 34,6%. <i>[Confirmar com a diretoria.]</i></li>
-  </ul>
-  <div class="n">5</div>
+  <div class="topo">
+    <div class="kicker">3 de 6 · Dados e painel do case como base</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
+  </div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>O que o case já comprova</h1>
+    <ul>
+      <li>O modelo de três tabelas (startups, editais, participações) vira o modelo de dados do produto.</li>
+      <li>As regras de elegibilidade (segmento, estágio, TRL e CNPJ) viram as regras do alerta.</li>
+      <li>A taxa de aprovação e a simulação da mentoria são o núcleo do ranking.</li>
+    </ul>
+    <div class="cards">
+      <div class="card"><div class="big">332</div><div class="cap">pares edital-startup elegíveis em 7 editais abertos em 15/01/2027</div></div>
+      <div class="card laranja"><div class="big">R$ 4,59 mi</div><div class="cap">recurso aprovado no histórico</div></div>
+      <div class="card azul"><div class="big">34,6%</div><div class="cap">taxa geral de aprovação (46 de 133 decisões)</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 3</span></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">6 · Próximos passos (90 dias)</div>
-  <h1>Validar, piloto e decisão</h1>
-  <ul>
-    <li><b>Dias 1–30:</b> 5 a 8 entrevistas (gestão, analistas e startups); definir a fonte oficial de cadastro; corrigir a base com a equipe.</li>
-    <li><b>Dias 31–60:</b> piloto do MVP com 10 startups e 2 órgãos.</li>
-    <li><b>Dias 61–90:</b> medir a métrica principal no piloto, escolher o modelo de receita e planejar a expansão ao DISEC.</li>
-    <li><b>Riscos:</b> qualidade do cadastro na origem; atualização dos editais; LGPD para dados de contato.</li>
-  </ul>
-  <div class="n">6</div>
+  <div class="topo">
+    <div class="kicker">4 de 6 · Modelo de valor para a ADTIS</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
+  </div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>Mais recurso captado para o ecossistema</h1>
+    <ul>
+      <li><b>Valor:</b> mais startups aprovadas em fomento, reforçando a missão de transferir tecnologia para o SUS.</li>
+      <li><b>Receita (a discutir):</b> assinatura de órgãos parceiros ou do DISEC; mentoria paga pelas startups com preço ligado ao ganho esperado; ou taxa de sucesso com teto por startup.</li>
+    </ul>
+    <div class="cards">
+      <div class="card"><div class="big">+R$ 1,69 mi</div><div class="cap">recurso adicional esperado com +10 pp de aprovação nas startups com TRL 4 a 6 (196 pares)</div></div>
+      <div class="card laranja"><div class="big">+32%</div><div class="cap">sobre a base esperada de R$ 5,30 mi, sem mentoria</div></div>
+    </div>
+    <p class="foot">Premissa: taxa de base por edital (ou por órgão, se houver menos de 5 decisões) e valor médio aprovado por proposta.</p>
+  </div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 4</span></div>
+</section>
+
+<section class="slide">
+  <div class="topo">
+    <div class="kicker">5 de 6 · Métrica principal de sucesso</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
+  </div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>Recurso aprovado por startup ativa, por ano</h1>
+    <ul>
+      <li><b>Métrica principal:</b> recurso aprovado por startup ativa no DISEC, por ano.</li>
+      <li><b>Métricas de apoio:</b> taxa de aprovação das propostas com mentoria; tempo entre abertura do edital e submissão; percentual de cadastros válidos (CNPJ, TRL, segmento).</li>
+    </ul>
+    <div class="destaque"><b>Meta sugerida em 12 meses:</b> dobrar a taxa de aprovação das propostas apoiadas, a partir da base de 34,6%. <i>[Confirmar com a diretoria.]</i></div>
+  </div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 5</span></div>
+</section>
+
+<section class="slide">
+  <div class="topo">
+    <div class="kicker">6 de 6 · Próximos passos (90 dias)</div>
+    <img src="../assets/logo_adtis_branca.png" alt="ADTIS">
+  </div>
+  <div class="faixa"></div>
+  <div class="corpo">
+    <h1>Validar, piloto e decisão</h1>
+    <ul>
+      <li><b>Dias 1–30:</b> 5 a 8 entrevistas (gestão, analistas e startups); definir a fonte oficial de cadastro; corrigir a base com a equipe.</li>
+      <li><b>Dias 31–60:</b> piloto do MVP com 10 startups e 2 órgãos.</li>
+      <li><b>Dias 61–90:</b> medir a métrica principal no piloto, escolher o modelo de receita e planejar a expansão ao DISEC.</li>
+    </ul>
+    <div class="destaque"><b>Riscos:</b> qualidade do cadastro na origem; atualização dos editais; LGPD para dados de contato.</div>
+  </div>
+  <div class="rodape"><span>ADTIS · DISEC · case técnico</span><span>dados fictícios · 6</span></div>
 </section>
 
 </body>
