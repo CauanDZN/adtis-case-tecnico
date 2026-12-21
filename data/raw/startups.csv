@@ -1,0 +1,119 @@
+id_startup,nome_startup,cnpj,segmento,estagio,trl,municipio,ano_fundacao,num_colaboradores,residente_disec,data_entrada_programa,email_contato
+ST001,ImunoScan,91.599.086/0001-76,Telemedicina,Escala,7,Fortaleza,2023,45,Sim,2024-12-26,contato.imunoscan@exemplo.com.br
+ST002,ClinHub,37179159000125,Telemedicina,Operação,,Sobral,2021,13,Não,27/12/2023,contato.clinhub@exemplo.com.br
+ST003,ImunoTech,27983728000137,Biotecnologia,operacao,7,Fortaleza,2021,4,Não,2025-06-15,contato.imunotech@exemplo.com.br
+ST004,MenteFlow,83.966.676/0001-61,Gestão em Saúde,Operação,4,Maracanaú,2025,5,Sim,2026-11-01,contato.menteflow@exemplo.com.br
+ST005,OncoCare,33.906.977/0001-24,Fármacos e Insumos,Operação,7,Fortaleza,2022,35,Não,2025-12-10,contato.oncocare@exemplo.com.br
+ST006,OcuSense,99.380.806/0001-10,Saúde Digital do Paciente,Operação,4,Maracanaú,2025,57,Não,2025-10-06,contato.ocusense@exemplo.com.br
+ST007,PediLab,52.423.748/0001-09,Telemedicina,Escala,8,FORTALEZA,2020,5,Sim,2025-11-12,contato.pedilab@exemplo.com.br
+ST008,MenteTech,55.684.569/0001-05,Telemedicina,Escala,9,Eusebio,2022,46,Não,2025-05-18,contato.mentetech@exemplo.com.br
+ST009,PulsoByte,07.726.224/0001-24,ia para diagnóstico,Operação,5,Caucaia,2021,25,sim,30/11/2025,contato.pulsobyte@exemplo.com.br
+ST010,BioCare,10.293.510/0001-58,Gestão em Saúde,Ideação,1,Maracanaú,2021,2,N,09/05/2026,contato.biocare@exemplo.com.br
+ST011,SeniorByte,88957604000171,Telemedicina,Validação,4,Sobral,2020,2,Não,11/04/2024,contato.seniorbyte@exemplo.com.br
+ST012,MenteCare,49.692.165/0001-60,Dispositivos Médicos,Operação,7,FORTALEZA,2020,29,sim,2024-09-02,contato.mentecare@exemplo.com.br
+ST013,PneumoTrack,63.050.111/0001-22,Dispositivos Médicos,Operação,5,Eusebio,2023,49,Não,2026-07-06,contato.pneumotrack@exemplo.com.br
+ST014,VitaHub,68512518000148,Telemedicina,Operação,7,Sobral,2017,23,N,30/05/2023,contato.vitahub@exemplo.com.br
+ST015,MediTech,57460439000114,Telemedicina,Tração,8,Fortaleza,2022,43,sim,2026-09-24,contato.meditech@exemplo.com.br
+ST016,OncoPro,52243703000144,Fármacos e Insumos,Tração,6,Fortaleza,2022,33,sim,2024-04-08,contato.oncopro@exemplo.com.br
+ST017,CardioPro,84076849000139,Gestão em Saúde,OPERAÇÃO,7,Sobral,2018,38,Não,08/05/2024,contato.cardiopro@exemplo.com.br
+ST018,CardioTech,80.797.834/0001-09,Biotecnologia,operacao,4,Maracanaú,2023,35,Não,2025-04-12,contato.cardiotech@exemplo.com.br
+ST019,SalusSmart,02.842.659/0001-10,gestão em saúde,Tração,,Fortaleza,2020,56,Sim,19/10/2026,contato.salussmart@exemplo.com.br
+ST020,GenScan,,Dispositivos Médicos,Validação,12,Juazeiro do Norte,2026,4,nao,2026-04-03,contato.genscan@exemplo.com.br
+ST021,OcuHub,25954313000100,Fármacos e Insumos,Validação,4,FORTALEZA,2021,4,Sim,2025-01-03,contato.ocuhub@exemplo.com.br
+ST022,BioByte,36.864.219/0001-86,Gestão em Saúde,Validação,3,Eusebio,2021,2,Sim,27/06/2026,contato.biobyte@exemplo.com.br
+ST023,GenLink,90.891.321/0001-16,Biotecnologia,Operação,4,Eusébio,2026,24,N,2025-01-12,contato.genlink@exemplo.com.br
+ST024,SalusTrack,94758659000155,saúde digital do paciente,Tração,,fortaleza,2021,31,Sim,04/06/2025,contato.salustrack@exemplo.com.br
+ST025,ClinScan,60116480000182,Telemedicina ,Validação,5,Fortaleza,2024,3,Não,2026-05-29,contato.clinscan@exemplo.com.br
+ST026,VitaLink,44.769.838/0001-10,Saúde Digital do Paciente,Validação,3,Fortaleza,2024,2,Sim,2026-01-01,contato.vitalink@exemplo.com.br
+ST027,NeuroSmart,75430508000129,Dispositivos Médicos,Validação,3,Fortaleza,2019,2,Sim,2024-09-17,contato.neurosmart@exemplo.com.br
+ST028,PneumoTech,82.836.374/0001-06,Saúde Digital do Paciente,Operação,4,Maracanaú,2017,56,sim,2023-06-17,contato.pneumotech@exemplo.com.br
+ST029,PulsoHub,74069567000153,fármacos e insumos,validacao,5,Maracanaú,2025,4,Não,15/01/2025,contato.pulsohub@exemplo.com.br
+ST030,ClinPro,47.865.156/0001-07,ia para diagnóstico,Operação,7,Fortaleza,2022,5,Não,2023-12-11,contato.clinpro@exemplo.com.br
+ST031,MediByte,95434812000151,Biotecnologia,TRAÇÃO,7,Juazeiro do Norte,2020,9,Sim,12/07/2024,contato.medibyte@exemplo.com.br
+ST032,MediSense,72.083.065/0001-59,Saúde Digital do Paciente,operacao,4,Fortaleza,2023,45,Não,2023-11-14,contato.medisense@exemplo.com.br
+ST033,ImunoCare,67.455.904/0001-82,Telemedicina,Operação,7,Juazeiro do Norte,2020,47,S,27/06/2025,contato.imunocare@exemplo.com.br
+ST034,ImunoByte,45.626.786/0001-95,Telemedicina,IDEAÇÃO,3,Fortaleza,2019,2,Sim,2024-06-26,contato.imunobyte@exemplo.com.br
+ST035,NeuroHub,69.225.645/0001-29,Telemedicina,Tração,8,Caucaia,2019,27,Sim,2023-03-21,contato.neurohub@exemplo.com.br
+ST036,SalusPro,,Gestão em Saúde,Operação,6,Sobral,2020,57,Não,2023-10-27,contato.saluspro@exemplo.com.br
+ST037,OrthoScan,38.036.155/0001-50,IA para Diagnóstico,Ideação,3,fortaleza,2023,4,Sim,2024-04-26,contato.orthoscan@exemplo.com.br
+ST038,NeuroFlow,26.575.407/0001-30,Biotecnologia ,Tração,7,Fortaleza,2025,59,Não,2025-12-21,contato.neuroflow@exemplo.com.br
+ST039,NutriLink,76212520000120,Farmacos e Insumos ,Validação,5,Eusébio,2024,2,Sim,2027-03-10,contato.nutrilink@exemplo.com.br
+ST040,PneumoMed,00.754.870/0001-56,biotecnologia,Operação,5,Fortaleza,2020,8,Sim,2024-11-16,contato.pneumomed@exemplo.com.br
+ST041,SalusByte,14819755000127,Fármacos e Insumos,Ideação,2,Sobral,2022,2,Sim,05/12/2024,contato.salusbyte@exemplo.com.br
+ST042,GenTrack,96.693.284/0001-18,Dispositivos Médicos,Tração,6,Maracanaú,2021,24,Não,2024-04-20,contato.gentrack@exemplo.com.br
+ST043,NeuroTrack,06.261.390/0001-30,Dispositivos Médicos,Operação,4,Caucaia,2024,13,sim,2024-12-17,contato.neurotrack@exemplo.com.br
+ST044,MenteMed,24851958000154,Biotecnologia,Operação,6,Fortaleza,2020,51,Não,14/06/2025,contato.mentemed@exemplo.com.br
+ST045,ImunoSense,04.630.738/0001-93,Gestão em Saúde,Tração,6,Fortaleza,2022,50,Sim,20/09/2025,contato.imunosense@exemplo.com.br
+ST046,NeuroPro,56.800.923/0001-82,IA para Diagnóstico,Operação,6,Juazeiro do Norte,2024,11,Não,24/02/2024,contato.neuropro@exemplo.com.br
+ST047,NutriPro,20.520.581/0001-08,Dispositivos Médicos,Tração,6,Fortaleza,2023,34,N,24/07/2023,contato.nutripro@exemplo.com.br
+ST048,ClinMed,22.901.603/0001-05,Saúde Digital do Paciente,Tração,7,Fortaleza,2021,24,Sim,21/05/2024,contato.clinmed@exemplo.com.br
+ST049,SeniorFlow,73842989000154,Saude Digital do Paciente ,validacao,5,Fortaleza - CE,2022,4,Não,2026-02-27,contato.seniorflow@exemplo.com.br
+ST050,SeniorTech,08.885.583/0001-97,Saude Digital do Paciente ,Validação,3,Juazeiro do Norte,2021,4,Não,2025-12-03,contato.seniortech@exemplo.com.br
+ST051,GenHub,72.010.731/0001-29,Biotecnologia,Operação,5,Maracanaú,2024,58,Não,04/01/2026,contato.genhub@exemplo.com.br
+ST052,SalusSense,35.542.279/0001-10,Fármacos e Insumos,Tração,8,Eusébio,2021,41,Sim,2025-12-03,contato.salussense@exemplo.com.br
+ST053,OcuMed,96.346.632/0001-80,Gestão em Saúde,Operação,4,Fortaleza,2024,21,Não,2025-08-25,contato.ocumed@exemplo.com.br
+ST054,OrthoCare,42.089.670/0001-76,Farmacos e Insumos ,Operação,7,Eusebio,2023,47,Sim,2024-03-27,contato.orthocare@exemplo.com.br
+ST055,SeniorSense,11825519000125,Biotecnologia ,TRAÇÃO,6,Fortaleza,2018,46,S,28/04/2023,contato.seniorsense@exemplo.com.br
+ST056,GenLogic,66339066000119,Dispositivos Médicos,Validação,3,Eusébio,2022,2,Não,09/01/2023,contato.genlogic@exemplo.com.br
+ST057,PulsoSmart,36.663.077/0001-99,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,2023,2,S,02/04/2026,contato.pulsosmart@exemplo.com.br
+ST058,GenMed,34443079000147,Telemedicina,Tração,6,fortaleza,2023,32,Não,01/09/2025,contato.genmed@exemplo.com.br
+ST059,ClinSense,29626992000149,Biotecnologia,Ideação,3,Fortaleza,2025,2,Não,2026-10-07,contato.clinsense@exemplo.com.br
+ST060,DermaScan,16990841000123,Saúde Digital do Paciente,tracao,6,Eusebio,2023,4,Sim,2026-01-10,contato.dermascan@exemplo.com.br
+ST061,OrthoHub,,Saúde Digital do Paciente,ideacao,1,Fortaleza,2022,2,Sim,27/05/2025,contato.orthohub@exemplo.com.br
+ST062,BioLink,30390905000186,IA para Diagnóstico,Tração,6,Eusébio,2020,59,Não,2023-03-22,contato.biolink@exemplo.com.br
+ST063,OncoTech,,Biotecnologia,Escala,9,Fortaleza,2019,11,Não,2025-11-19,contato.oncotech@exemplo.com.br
+ST064,NeuroSense,48501928000186,Dispositivos Médicos,Validação,3,Fortaleza,2023,3,Não,2025-11-26,contato.neurosense@exemplo.com.br
+ST065,ImunoMed,31.611.999/0001-39,IA para Diagnóstico,tracao,6,Eusébio,2022,29,Sim,2024-05-28,contato.imunomed@exemplo.com.br
+ST066,OcuTech,70101468000158,Gestão em Saúde,Ideação,2,Fortaleza,2021,1,Não,23/03/2024,contato.ocutech@exemplo.com.br
+ST067,ImunoSmart,23467899000152,Gestão em Saúde,Tração,7,Caucaia,2022,48,N,17/04/2026,contato.imunosmart@exemplo.com.br
+ST068,GenCare,62737764000111,Farmacos e Insumos ,operacao,6,Fortaleza,2019,38,Não,2025-01-19,contato.gencare@exemplo.com.br
+ST069,MediTrack,22.455.074/0001-55,Biotecnologia,tracao,6,Eusébio,2024,15,Sim,2024-10-17,contato.meditrack@exemplo.com.br
+ST070,NutriLab,14485258000130,Gestão em Saúde,Validação,4,Sobral,2019,1,Sim,13/03/2025,contato.nutrilab@exemplo.com.br
+ST071,DermaSense,,Gestão em Saúde,Validação,3,Fortaleza,2023,3,Sim,30/01/2024,contato.dermasense@exemplo.com.br
+ST072,NutriLogic,96273614000116,IA para Diagnóstico,Tração,7,Fortaleza,2021,10,Não,2023-08-22,contato.nutrilogic@exemplo.com.br
+ST073,VitaScan,74.488.072/0001-66,biotecnologia,Tração,7,Juazeiro do Norte,2020,27,Sim,2023-08-22,contato.vitascan@exemplo.com.br
+ST074,DermaLink,75.699.951/0001-08,Saúde Digital do Paciente,Operação,4,Fortaleza,2021,13,Não,2026-04-11,contato.dermalink@exemplo.com.br
+ST075,OcuLink,29.980.088/0001-37,dispositivos médicos,Validação,3,Eusébio,2024,4,Não,02/07/2024,contato.oculink@exemplo.com.br
+ST076,ClinLogic,,Fármacos e Insumos,validacao,4,Fortaleza,2022,1,Não,28/07/2025,contato.clinlogic@exemplo.com.br
+ST077,OcuByte,41323935000196,Saúde Digital do Paciente,Ideação,,Eusebio,2021,4,Sim,2026-01-08,contato.ocubyte@exemplo.com.br
+ST078,OcuTrack,83199969000160,Telemedicina,Validação,3,Fortaleza - CE,2022,1,Sim,2024-01-25,contato.ocutrack@exemplo.com.br
+ST079,DermaPro,05387724000153,Gestão em Saúde,Validação,4,Eusébio,2020,3,Sim,26/06/2023,contato.dermapro@exemplo.com.br
+ST080,BioMed,52331133000147,Dispositivos Médicos,Escala,7,fortaleza,2025,3,Sim,2026-01-25,contato.biomed@exemplo.com.br
+ST081,CardioLogic,,Saúde Digital do Paciente,Operação,7,Eusebio,2019,3,Não,2024-04-10,contato.cardiologic@exemplo.com.br
+ST082,BioHub,29.284.267/0001-30,biotecnologia,Ideação,2,Sobral,2023,4,N,2026-08-28,contato.biohub@exemplo.com.br
+ST083,OrthoSense,46.297.615/0001-22,Dispositivos Medicos ,Tração,7,Fortaleza,2024,11,S,2025-10-11,contato.orthosense@exemplo.com.br
+ST084,PulsoTech,70564851000142,Biotecnologia,Tração,7,Maracanaú,2020,34,Não,2025-08-12,contato.pulsotech@exemplo.com.br
+ST085,SeniorScan,64.454.102/0001-60,IA para Diagnóstico,Ideação,2,Fortaleza,2020,2,Sim,14/05/2024,contato.seniorscan@exemplo.com.br
+ST086,ClinTrack,34436489000160,Telemedicina ,Validação,3,Fortaleza,2019,4,S,2024-05-14,contato.clintrack@exemplo.com.br
+ST087,ImunoLogic,99.834.094/0001-61,Telemedicina,Validação,3,Fortaleza,2026,3,Sim,05/01/2026,contato.imunologic@exemplo.com.br
+ST088,NutriCare,11854570000165,Saúde Digital do Paciente,Tração,6,Fortaleza - CE,2018,16,N,2023-03-26,contato.nutricare@exemplo.com.br
+ST089,OrthoTech,78.548.076/0001-43,Dispositivos Médicos,Validação,4,Sobral,2025,2,Não,2026-07-24,contato.orthotech@exemplo.com.br
+ST090,NeuroByte,22.658.353/0001-16,ia para diagnóstico,Operação,12,Eusébio,2021,4,Não,2024-08-27,contato.neurobyte@exemplo.com.br
+ST091,PulsoSense,49.896.010/0001-46,Biotecnologia,Ideação,3,Fortaleza,2019,3,Não,2024-03-28,contato.pulsosense@exemplo.com.br
+ST092,HemoSense,23462112000160,Biotecnologia,TRAÇÃO,7,Fortaleza,2025,38,Sim,2025-04-09,contato.hemosense@exemplo.com.br
+ST093,OrthoByte,03.899.280/0001-00,Telemedicina,Validação,4,Fortaleza,2022,1,S,2023-10-29,contato.orthobyte@exemplo.com.br
+ST094,DermaLab,,Saúde Digital do Paciente,Validação,3,Eusébio,2020,2,Não,31/01/2026,contato.dermalab@exemplo.com.br
+ST095,NeuroLab,28149413000151,IA para Diagnóstico,Tração,6,Fortaleza,2023,9,Não,07/04/2025,contato.neurolab@exemplo.com.br
+ST096,BioSmart,44.217.403/0001-65,Saúde Digital do Paciente,Escala,7,fortaleza,2020,42,Não,2025-10-09,contato.biosmart@exemplo.com.br
+ST097,HemoFlow,86219315000140,Telemedicina,Operação,5,Fortaleza,2019,11,Não,2023-03-11,contato.hemoflow@exemplo.com.br
+ST098,ClinFlow,90.282.815/0001-01,Dispositivos Médicos,Operação,4,Sobral,2019,7,Sim,2023-05-09,contato.clinflow@exemplo.com.br
+ST099,HemoLink,18421916000180,ia para diagnóstico,Operação,5,Eusebio,2022,53,sim,2025-03-10,contato.hemolink@exemplo.com.br
+ST100,VitaByte,34.731.825/0001-06,Fármacos e Insumos,Operação,6,Fortaleza,2019,8,nao,2023-09-26,contato.vitabyte@exemplo.com.br
+ST101,OncoHub,31.652.318/0001-80,Saúde Digital do Paciente,Validação,5,Fortaleza,2026,2,Não,2025-04-22,contato.oncohub@exemplo.com.br
+ST102,OncoByte,95049045000167,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,2018,40,Sim,23/12/2023,contato.oncobyte@exemplo.com.br
+ST103,DermaLogic,56.938.574/0001-60,Gestão em Saúde,Ideação,1,Fortaleza,2023,4,Não,30/03/2023,contato.dermalogic@exemplo.com.br
+ST104,OrthoSmart,31.794.441/0001-36,Biotecnologia,Operação,6,Fortaleza,2020,51,Não,11/10/2026,contato.orthosmart@exemplo.com.br
+ST105,MenteLab,10.748.253/0001-03,Fármacos e Insumos,Tração,8,Maracanaú,2022,5,Não,2025-02-06,contato.mentelab@exemplo.com.br
+ST106,DermaTrack,76196915000186,Saúde Digital do Paciente,Escala,8,Fortaleza,2019,15,nao,2023-08-26,contato.dermatrack@exemplo.com.br
+ST107,PulsoFlow,21.661.141/0001-25,Dispositivos Médicos,Tração,7,Fortaleza,2018,39,Não,2023-04-21,contato.pulsoflow@exemplo.com.br
+ST108,CardioCare,,IA para Diagnostico ,Ideação,1,Fortaleza,2021,2,Sim,14/08/2024,contato.cardiocare@exemplo.com.br
+ST109,VitaSmart,08.278.597/0001-42,Saúde Digital do Paciente,Operação,7,Fortaleza,2024,8,Não,2026-07-16,contato.vitasmart@exemplo.com.br
+ST110,SalusScan,51.873.052/0001-03,Fármacos e Insumos,Validação,4,Fortaleza,2018,4,Não,2023-10-23,contato.salusscan@exemplo.com.br
+ST111,PULSOSENSE,49896010000146,Biotecnologia,Ideação,3,Fortaleza,2019,1,Não,2024-03-28,contato.pulsosense@exemplo.com.br
+ST112,NeuroTrack S.A.,06261390000130,Dispositivos Médicos,Operação,4,Caucaia,2024,13,sim,2024-12-17,CONTATO.NEUROTRACK@EXEMPLO.COM.BR
+ST113,OrthoScan  ,38036155000150,IA para Diagnóstico,Ideação,3,fortaleza,2023,2,Sim,2024-04-26,contato.orthoscan@exemplo.com.br
+ST114,GENTRACK LTDA,96693284000118,Dispositivos Médicos,Tração,6,Maracanaú,2021,24,Não,2024-04-20,CONTATO.GENTRACK@EXEMPLO.COM.BR
+ST115,MediByte  ,95.434.812/0001-51,Biotecnologia,TRAÇÃO,7,Juazeiro do Norte,2020,7,Sim,12/07/2024,contato.medibyte@exemplo.com.br
+ST116,ImunoCare S.A.,67455904000182,Telemedicina,Operação,7,Juazeiro do Norte,2020,47,S,27/06/2025,CONTATO.IMUNOCARE@EXEMPLO.COM.BR
+ST117,SALUSPRO,,Gestão em Saúde,Operação,6,Sobral,2020,55,Não,2023-10-27,contato.saluspro@exemplo.com.br
+ST118,OrthoHub S.A.,,Saúde Digital do Paciente,ideacao,1,Fortaleza,2022,2,Sim,27/05/2025,CONTATO.ORTHOHUB@EXEMPLO.COM.BR

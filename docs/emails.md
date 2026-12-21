@@ -1,0 +1,57 @@
+# Textos de e-mail — Case técnico ADTIS
+
+Não enviados. Revisar, ajustar e enviar pelo próprio e-mail.
+
+---
+
+## 1. Confirmação de recebimento (enviar em 21/12)
+
+**Assunto:** Re: [assunto original do e-mail da ADTIS]
+
+Boa tarde,
+
+Confirmo o recebimento do e-mail com o case técnico para a vaga de Coordenador(a) de Inovação, Dados e Produtos Digitais, com o enunciado e as bases de dados.
+
+Entrega prevista até 24/12, dentro do prazo.
+
+Atenciosamente,
+Cauan Victor
+
+---
+
+## 2. Dúvidas sobre o case (enviar até 22/12, 9h)
+
+**Assunto:** Dúvidas sobre o case técnico ADTIS — Cauan Victor
+
+Boa tarde,
+
+Tenho algumas dúvidas para registrar premissas no README, sem alterar o enunciado:
+
+1. **Indeferida:** devo tratar "Indeferida" como reprovada no cálculo da taxa de aprovação? Assumi que sim, com registro no README.
+2. **TRL ausente ou fora da escala 1–9** (há 4 casos ausentes e 2 com valor 12): assumi que a startup não é elegível a editais com faixa de TRL. Está correto?
+3. **Datas:** assumi o formato dd/mm/aaaa para as datas que aparecem assim. Confirmam?
+4. **Propostas repetidas:** há 3 registros idênticos (PA0058, PA0063 e PA0109). Assumi que devem ser contados uma vez. Confirmam?
+5. **Painel:** o link público do Streamlit Community Cloud é aceito como alternativa ao Looker Studio ou ao Power BI publicado?
+
+Obrigado,
+Cauan Victor
+
+---
+
+## 3. Entrega do case (enviar em 24/12, até 12h)
+
+**Assunto:** Case Técnico ADTIS — Cauan Victor
+
+Boa tarde,
+
+Segue a entrega do case técnico para Coordenador(a) de Inovação, Dados e Produtos Digitais, em um único e-mail, com os quatro itens:
+
+1. **Código e banco de dados (Parte 1):** [link do repositório ou arquivo .zip anexado]
+2. **README** com relatório de qualidade, modelo de dados e instruções de execução: dentro do repositório ou do .zip.
+3. **Painel (Parte 2):** [link público] e capturas de tela em anexo (3 a 5).
+4. **Proposta de produto (Parte 3):** PDF com 6 slides em anexo.
+
+Fico à disposição para a apresentação, se a banca julgar necessário.
+
+Atenciosamente,
+Cauan Victor

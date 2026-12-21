@@ -1,0 +1,153 @@
+﻿tabela,id,problema,decisao
+startups,ST002,TRL ausente,definido como nulo; não elegível a editais com faixa de TRL
+startups,ST002,data_entrada_programa em formato dd/mm/aaaa: '27/12/2023',convertida para aaaa-mm-dd
+startups,ST003,estágio com grafia fora do padrão: 'operacao',padronizado para 'Operação'
+startups,ST005,CNPJ com dígitos verificadores inválidos: '33.906.977/0001-24',marcada como inválida; não elegível a editais que exigem CNPJ
+startups,ST007,município com grafia fora do padrão: 'FORTALEZA',padronizado para 'Fortaleza'
+startups,ST008,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST009,data_entrada_programa em formato dd/mm/aaaa: '30/11/2025',convertida para aaaa-mm-dd
+startups,ST009,segmento com grafia fora do padrão: 'ia para diagnóstico',padronizado para 'IA para Diagnóstico'
+startups,ST010,data_entrada_programa em formato dd/mm/aaaa: '09/05/2026',convertida para aaaa-mm-dd
+startups,ST011,data_entrada_programa em formato dd/mm/aaaa: '11/04/2024',convertida para aaaa-mm-dd
+startups,ST012,município com grafia fora do padrão: 'FORTALEZA',padronizado para 'Fortaleza'
+startups,ST013,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST014,data_entrada_programa em formato dd/mm/aaaa: '30/05/2023',convertida para aaaa-mm-dd
+startups,ST017,data_entrada_programa em formato dd/mm/aaaa: '08/05/2024',convertida para aaaa-mm-dd
+startups,ST017,estágio com grafia fora do padrão: 'OPERAÇÃO',padronizado para 'Operação'
+startups,ST018,estágio com grafia fora do padrão: 'operacao',padronizado para 'Operação'
+startups,ST019,TRL ausente,definido como nulo; não elegível a editais com faixa de TRL
+startups,ST019,data_entrada_programa em formato dd/mm/aaaa: '19/10/2026',convertida para aaaa-mm-dd
+startups,ST019,segmento com grafia fora do padrão: 'gestão em saúde',padronizado para 'Gestão em Saúde'
+startups,ST020,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST020,TRL fora da escala 1–9: '12',definido como nulo
+startups,ST021,município com grafia fora do padrão: 'FORTALEZA',padronizado para 'Fortaleza'
+startups,ST022,data_entrada_programa em formato dd/mm/aaaa: '27/06/2026',convertida para aaaa-mm-dd
+startups,ST022,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST024,TRL ausente,definido como nulo; não elegível a editais com faixa de TRL
+startups,ST024,data_entrada_programa em formato dd/mm/aaaa: '04/06/2025',convertida para aaaa-mm-dd
+startups,ST024,segmento com grafia fora do padrão: 'saúde digital do paciente',padronizado para 'Saúde Digital do Paciente'
+startups,ST024,município com grafia fora do padrão: 'fortaleza',padronizado para 'Fortaleza'
+startups,ST029,CNPJ com dígitos verificadores inválidos: '74069567000153',marcada como inválida; não elegível a editais que exigem CNPJ
+startups,ST029,data_entrada_programa em formato dd/mm/aaaa: '15/01/2025',convertida para aaaa-mm-dd
+startups,ST029,segmento com grafia fora do padrão: 'fármacos e insumos',padronizado para 'Fármacos e Insumos'
+startups,ST029,estágio com grafia fora do padrão: 'validacao',padronizado para 'Validação'
+startups,ST030,segmento com grafia fora do padrão: 'ia para diagnóstico',padronizado para 'IA para Diagnóstico'
+startups,ST031,data_entrada_programa em formato dd/mm/aaaa: '12/07/2024',convertida para aaaa-mm-dd
+startups,ST031,estágio com grafia fora do padrão: 'TRAÇÃO',padronizado para 'Tração'
+startups,ST032,estágio com grafia fora do padrão: 'operacao',padronizado para 'Operação'
+startups,ST033,data_entrada_programa em formato dd/mm/aaaa: '27/06/2025',convertida para aaaa-mm-dd
+startups,ST034,estágio com grafia fora do padrão: 'IDEAÇÃO',padronizado para 'Ideação'
+startups,ST036,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST037,município com grafia fora do padrão: 'fortaleza',padronizado para 'Fortaleza'
+startups,ST039,data de entrada posterior à data de referência (2027-01-15),mantida; marcada para revisão
+startups,ST039,segmento com grafia fora do padrão: 'Farmacos e Insumos',padronizado para 'Fármacos e Insumos'
+startups,ST040,segmento com grafia fora do padrão: 'biotecnologia',padronizado para 'Biotecnologia'
+startups,ST041,data_entrada_programa em formato dd/mm/aaaa: '05/12/2024',convertida para aaaa-mm-dd
+startups,ST044,data_entrada_programa em formato dd/mm/aaaa: '14/06/2025',convertida para aaaa-mm-dd
+startups,ST045,data_entrada_programa em formato dd/mm/aaaa: '20/09/2025',convertida para aaaa-mm-dd
+startups,ST046,data_entrada_programa em formato dd/mm/aaaa: '24/02/2024',convertida para aaaa-mm-dd
+startups,ST047,data_entrada_programa em formato dd/mm/aaaa: '24/07/2023',convertida para aaaa-mm-dd
+startups,ST048,data_entrada_programa em formato dd/mm/aaaa: '21/05/2024',convertida para aaaa-mm-dd
+startups,ST049,segmento com grafia fora do padrão: 'Saude Digital do Paciente',padronizado para 'Saúde Digital do Paciente'
+startups,ST049,estágio com grafia fora do padrão: 'validacao',padronizado para 'Validação'
+startups,ST050,segmento com grafia fora do padrão: 'Saude Digital do Paciente',padronizado para 'Saúde Digital do Paciente'
+startups,ST051,data_entrada_programa em formato dd/mm/aaaa: '04/01/2026',convertida para aaaa-mm-dd
+startups,ST054,segmento com grafia fora do padrão: 'Farmacos e Insumos',padronizado para 'Fármacos e Insumos'
+startups,ST054,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST055,data_entrada_programa em formato dd/mm/aaaa: '28/04/2023',convertida para aaaa-mm-dd
+startups,ST055,estágio com grafia fora do padrão: 'TRAÇÃO',padronizado para 'Tração'
+startups,ST056,data_entrada_programa em formato dd/mm/aaaa: '09/01/2023',convertida para aaaa-mm-dd
+startups,ST057,data_entrada_programa em formato dd/mm/aaaa: '02/04/2026',convertida para aaaa-mm-dd
+startups,ST058,data_entrada_programa em formato dd/mm/aaaa: '01/09/2025',convertida para aaaa-mm-dd
+startups,ST058,município com grafia fora do padrão: 'fortaleza',padronizado para 'Fortaleza'
+startups,ST060,estágio com grafia fora do padrão: 'tracao',padronizado para 'Tração'
+startups,ST060,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST061,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST061,data_entrada_programa em formato dd/mm/aaaa: '27/05/2025',convertida para aaaa-mm-dd
+startups,ST061,estágio com grafia fora do padrão: 'ideacao',padronizado para 'Ideação'
+startups,ST063,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST065,estágio com grafia fora do padrão: 'tracao',padronizado para 'Tração'
+startups,ST066,data_entrada_programa em formato dd/mm/aaaa: '23/03/2024',convertida para aaaa-mm-dd
+startups,ST067,data_entrada_programa em formato dd/mm/aaaa: '17/04/2026',convertida para aaaa-mm-dd
+startups,ST068,segmento com grafia fora do padrão: 'Farmacos e Insumos',padronizado para 'Fármacos e Insumos'
+startups,ST068,estágio com grafia fora do padrão: 'operacao',padronizado para 'Operação'
+startups,ST069,estágio com grafia fora do padrão: 'tracao',padronizado para 'Tração'
+startups,ST070,data_entrada_programa em formato dd/mm/aaaa: '13/03/2025',convertida para aaaa-mm-dd
+startups,ST071,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST071,data_entrada_programa em formato dd/mm/aaaa: '30/01/2024',convertida para aaaa-mm-dd
+startups,ST073,segmento com grafia fora do padrão: 'biotecnologia',padronizado para 'Biotecnologia'
+startups,ST075,data_entrada_programa em formato dd/mm/aaaa: '02/07/2024',convertida para aaaa-mm-dd
+startups,ST075,segmento com grafia fora do padrão: 'dispositivos médicos',padronizado para 'Dispositivos Médicos'
+startups,ST076,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST076,data_entrada_programa em formato dd/mm/aaaa: '28/07/2025',convertida para aaaa-mm-dd
+startups,ST076,estágio com grafia fora do padrão: 'validacao',padronizado para 'Validação'
+startups,ST077,TRL ausente,definido como nulo; não elegível a editais com faixa de TRL
+startups,ST077,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST079,data_entrada_programa em formato dd/mm/aaaa: '26/06/2023',convertida para aaaa-mm-dd
+startups,ST080,CNPJ com dígitos verificadores inválidos: '52331133000147',marcada como inválida; não elegível a editais que exigem CNPJ
+startups,ST080,município com grafia fora do padrão: 'fortaleza',padronizado para 'Fortaleza'
+startups,ST081,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST081,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST082,segmento com grafia fora do padrão: 'biotecnologia',padronizado para 'Biotecnologia'
+startups,ST083,segmento com grafia fora do padrão: 'Dispositivos Medicos',padronizado para 'Dispositivos Médicos'
+startups,ST085,data_entrada_programa em formato dd/mm/aaaa: '14/05/2024',convertida para aaaa-mm-dd
+startups,ST087,data_entrada_programa em formato dd/mm/aaaa: '05/01/2026',convertida para aaaa-mm-dd
+startups,ST090,TRL fora da escala 1–9: '12',definido como nulo
+startups,ST090,segmento com grafia fora do padrão: 'ia para diagnóstico',padronizado para 'IA para Diagnóstico'
+startups,ST092,estágio com grafia fora do padrão: 'TRAÇÃO',padronizado para 'Tração'
+startups,ST094,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST094,data_entrada_programa em formato dd/mm/aaaa: '31/01/2026',convertida para aaaa-mm-dd
+startups,ST095,data_entrada_programa em formato dd/mm/aaaa: '07/04/2025',convertida para aaaa-mm-dd
+startups,ST096,CNPJ com dígitos verificadores inválidos: '44.217.403/0001-65',marcada como inválida; não elegível a editais que exigem CNPJ
+startups,ST096,município com grafia fora do padrão: 'fortaleza',padronizado para 'Fortaleza'
+startups,ST099,segmento com grafia fora do padrão: 'ia para diagnóstico',padronizado para 'IA para Diagnóstico'
+startups,ST099,município com grafia fora do padrão: 'Eusebio',padronizado para 'Eusébio'
+startups,ST102,data_entrada_programa em formato dd/mm/aaaa: '23/12/2023',convertida para aaaa-mm-dd
+startups,ST103,data_entrada_programa em formato dd/mm/aaaa: '30/03/2023',convertida para aaaa-mm-dd
+startups,ST104,data_entrada_programa em formato dd/mm/aaaa: '11/10/2026',convertida para aaaa-mm-dd
+startups,ST105,CNPJ com dígitos verificadores inválidos: '10.748.253/0001-03',marcada como inválida; não elegível a editais que exigem CNPJ
+startups,ST108,CNPJ ausente,marcada como ausente; não elegível a editais que exigem CNPJ
+startups,ST108,data_entrada_programa em formato dd/mm/aaaa: '14/08/2024',convertida para aaaa-mm-dd
+startups,ST108,segmento com grafia fora do padrão: 'IA para Diagnostico',padronizado para 'IA para Diagnóstico'
+startups,ST111,cadastro duplicado de ST091 ('PULSOSENSE'),removido; registro unificado em ST091
+startups,ST112,cadastro duplicado de ST043 ('NeuroTrack S.A.'),removido; registro unificado em ST043
+startups,ST113,cadastro duplicado de ST037 ('OrthoScan'),removido; registro unificado em ST037
+startups,ST114,cadastro duplicado de ST042 ('GENTRACK LTDA'),removido; registro unificado em ST042
+startups,ST115,cadastro duplicado de ST031 ('MediByte'),removido; registro unificado em ST031
+startups,ST116,cadastro duplicado de ST033 ('ImunoCare S.A.'),removido; registro unificado em ST033
+startups,ST117,cadastro duplicado de ST036 ('SALUSPRO'),removido; registro unificado em ST036
+startups,ST118,cadastro duplicado de ST061 ('OrthoHub S.A.'),removido; registro unificado em ST061
+participacoes,PA0002,aponta para cadastro duplicado ST112,redirecionada para ST043
+participacoes,PA0027,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0058,registro repetido,mantida a primeira ocorrência
+participacoes,PA0131,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0159,startup inexistente no cadastro: ST205,excluída das análises
+participacoes,PA0046,proposta aprovada sem valor aprovado informado,mantida; não entra no total de recurso captado
+participacoes,PA0070,aponta para cadastro duplicado ST112,redirecionada para ST043
+participacoes,PA0129,status com grafia fora do padrão: 'APROVADA',padronizado para 'Aprovada'
+participacoes,PA0148,aponta para cadastro duplicado ST117,redirecionada para ST036
+participacoes,PA0148,status com grafia fora do padrão: 'aprovado',padronizado para 'Aprovada'
+participacoes,PA0148,"valor aprovado (110,000) maior que o solicitado (95,000)",mantido; marcado para revisão
+participacoes,PA0089,status com grafia fora do padrão: 'APROVADA',padronizado para 'Aprovada'
+participacoes,PA0103,aponta para cadastro duplicado ST111,redirecionada para ST091
+participacoes,PA0088,proposta aprovada sem valor aprovado informado,mantida; não entra no total de recurso captado
+participacoes,PA0161,startup inexistente no cadastro: ST199,excluída das análises
+participacoes,PA0075,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0057,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0092,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0155,submissão em 2024-07-01 fora da janela do edital ED24,mantida; marcada para revisão
+participacoes,PA0072,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0141,status com grafia fora do padrão: 'aprovado',padronizado para 'Aprovada'
+participacoes,PA0024,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0127,submissão em 2025-12-18 fora da janela do edital ED21,mantida; marcada para revisão
+participacoes,PA0059,aponta para cadastro duplicado ST114,redirecionada para ST042
+participacoes,PA0063,registro repetido,mantida a primeira ocorrência
+participacoes,PA0160,startup inexistente no cadastro: ST199,excluída das análises
+participacoes,PA0153,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'
+participacoes,PA0114,aponta para cadastro duplicado ST116,redirecionada para ST033
+participacoes,PA0109,registro repetido,mantida a primeira ocorrência
+participacoes,PA0085,proposta aprovada sem valor aprovado informado,mantida; não entra no total de recurso captado
+participacoes,PA0158,startup inexistente no cadastro: ST260,excluída das análises
+participacoes,PA0157,startup inexistente no cadastro: ST248,excluída das análises
+participacoes,PA0156,startup inexistente no cadastro: ST230,excluída das análises
+participacoes,PA0119,status com grafia fora do padrão: 'reprovado',padronizado para 'Reprovada'

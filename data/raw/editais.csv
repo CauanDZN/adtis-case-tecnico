@@ -1,0 +1,25 @@
+id_edital,nome_edital,orgao,valor_maximo_projeto,trl_minimo,trl_maximo,segmentos_elegiveis,estagios_elegiveis,exige_cnpj,data_abertura,data_encerramento,contrapartida_pct
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,500000,1,6,Todos,Ideação;Validação;Operação;Tração,Não,2026-12-05,2027-03-05,5
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,200000,3,8,Fármacos e Insumos;IA para Diagnóstico;Saúde Digital do Paciente,Ideação;Validação;Operação;Tração;Escala,Não,2026-12-01,2027-01-28,20
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,500000,6,9,Biotecnologia;IA para Diagnóstico;Telemedicina,Operação;Tração;Escala,Sim,2026-11-19,2027-01-29,5
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,50000,5,9,Todos,Validação;Operação;Tração;Escala,Sim,2026-12-08,2027-02-05,10
+ED05,Pesquisa Aplicada em Saúde 2026 — Chamada 2,EMBRAPII,50000,1,6,Todos,Ideação;Validação;Operação;Tração,Sim,2026-11-18,2027-02-24,20
+ED06,Escala Healthtech 2027 — Chamada 2,SDE-CE,150000,2,6,IA para Diagnóstico;Telemedicina,Ideação;Validação;Operação;Tração,Não,2027-01-05,2027-02-09,5
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,500000,2,7,Todos,Ideação;Validação;Operação;Tração;Escala,Sim,2026-11-14,2027-03-02,10
+ED08,Conecta ICT-Empresa 2024 — Chamada 2,FINEP,150000,2,7,Biotecnologia;Telemedicina,Ideação;Validação;Operação;Tração;Escala,Sim,2024-05-30,2024-08-08,10
+ED09,Aceleração DISEC 2026 — Chamada 2,BNB,200000,2,6,Todos,Ideação;Validação;Operação;Tração,Sim,2026-06-09,2026-08-03,10
+ED10,Tecnova Saúde 2026 — Chamada 1,FUNCAP,300000,4,9,Biotecnologia;Fármacos e Insumos;Saúde Digital do Paciente;Telemedicina,Validação;Operação;Tração;Escala,Sim,2026-01-19,2026-03-07,0
+ED11,Escala Healthtech 2024 — Chamada 2,EMBRAPII,100000,6,9,Todos,Operação;Tração;Escala,Sim,2024-06-12,2024-07-21,0
+ED12,Tecnova Saúde 2024 — Chamada 3,Sebrae,500000,4,8,Dispositivos Médicos;Gestão em Saúde;IA para Diagnóstico;Saúde Digital do Paciente,Validação;Operação;Tração;Escala,Sim,2024-11-05,2024-12-24,20
+ED13,Saúde 4.0 2024 — Chamada 2,SDE-CE,150000,2,5,Gestão em Saúde;IA para Diagnóstico,Ideação;Validação;Operação,Sim,2024-07-24,2024-09-04,0
+ED14,Pesquisa Aplicada em Saúde 2026 — Chamada 2,BNB,150000,4,9,Biotecnologia;Dispositivos Médicos;Gestão em Saúde;Telemedicina,Validação;Operação;Tração;Escala,Sim,2026-03-21,2026-05-04,0
+ED15,Aceleração DISEC 2024 — Chamada 1,BNB,200000,4,6,Todos,Validação;Operação;Tração,Sim,2024-07-15,2024-09-10,20
+ED16,Startup Saúde CE 2024 — Chamada 2,Sebrae,200000,4,7,IA para Diagnóstico;Telemedicina,Validação;Operação;Tração;Escala,Sim,2024-08-12,2024-09-15,0
+ED17,Inova Saúde 2024 — Chamada 3,Sebrae,80000,3,5,Fármacos e Insumos;Gestão em Saúde;Telemedicina,Ideação;Validação;Operação,Não,2024-07-12,2024-08-22,0
+ED18,Pesquisa Aplicada em Saúde 2026 — Chamada 1,FUNCAP,50000,1,4,Biotecnologia;Fármacos e Insumos;Telemedicina,Ideação;Validação;Operação,Sim,2026-05-24,2026-08-05,0
+ED19,Bio Nordeste 2025 — Chamada 1,FUNCAP,100000,3,7,Dispositivos Médicos;IA para Diagnóstico,Ideação;Validação;Operação;Tração;Escala,Não,2025-11-12,2026-01-07,20
+ED20,Inovação Aberta Hospitalar 2024 — Chamada 3,EMBRAPII,80000,6,8,Fármacos e Insumos;Telemedicina,Operação;Tração;Escala,Sim,2024-02-01,2024-03-02,0
+ED21,Saúde 4.0 2025 — Chamada 3,Sebrae,300000,3,6,Biotecnologia;Dispositivos Médicos;Gestão em Saúde;Saúde Digital do Paciente,Ideação;Validação;Operação;Tração,Sim,2025-10-02,2025-12-07,0
+ED22,Pesquisa Aplicada em Saúde 2024 — Chamada 3,SDE-CE,500000,2,4,Biotecnologia;Saúde Digital do Paciente,Ideação;Validação;Operação,Sim,2024-10-23,2024-12-14,0
+ED23,Escala Healthtech 2025 — Chamada 1,Sebrae,100000,5,9,Biotecnologia;Dispositivos Médicos,Validação;Operação;Tração;Escala,Sim,2025-09-24,2025-11-07,20
+ED24,Mulheres na Inovação em Saúde 2024 — Chamada 3,BNB,100000,4,8,Dispositivos Médicos;Gestão em Saúde;Saúde Digital do Paciente;Telemedicina,Validação;Operação;Tração;Escala,Não,2024-04-04,2024-06-17,10

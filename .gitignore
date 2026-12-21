@@ -1,0 +1,13 @@
+# Segredos: nunca versionar
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ambiente local
+.DS_Store
+Thumbs.db

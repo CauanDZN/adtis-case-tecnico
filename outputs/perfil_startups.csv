@@ -1,0 +1,29 @@
+﻿dimensao,categoria,quantidade,percentual
+estagio,Operação,35,31.8
+estagio,Tração,28,25.5
+estagio,Validação,27,24.5
+estagio,Ideação,13,11.8
+estagio,Escala,7,6.4
+segmento,Saúde Digital do Paciente,21,19.1
+segmento,Biotecnologia,18,16.4
+segmento,Telemedicina,17,15.5
+segmento,Dispositivos Médicos,15,13.6
+segmento,Gestão em Saúde,14,12.7
+segmento,Fármacos e Insumos,13,11.8
+segmento,IA para Diagnóstico,12,10.9
+municipio,Fortaleza,59,53.6
+municipio,Eusébio,19,17.3
+municipio,Maracanaú,10,9.1
+municipio,Sobral,10,9.1
+municipio,Juazeiro do Norte,8,7.3
+municipio,Caucaia,4,3.6
+trl,7,24,21.8
+trl,4,19,17.3
+trl,6,18,16.4
+trl,3,16,14.5
+trl,5,11,10.0
+trl,8,6,5.5
+trl,Não informado,6,5.5
+trl,1,4,3.6
+trl,2,4,3.6
+trl,9,2,1.8
