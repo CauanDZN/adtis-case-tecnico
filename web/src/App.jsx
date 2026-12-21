@@ -222,13 +222,43 @@ function Convite() {
   const top = useMemo(() => dados.oportunidades.slice(0, 30), []);
   const [chave, setChave] = useState(top.length ? `${top[0].id_edital}-${top[0].id_startup}` : "");
   const o = top.find((x) => `${x.id_edital}-${x.id_startup}` === chave);
-  const texto = dados.ia.convites[chave];
+  const salvo = dados.ia.convites[chave];
+  const [novo, setNovo] = useState(null);
+  const [gerando, setGerando] = useState(false);
+  const [erro, setErro] = useState("");
+  const texto = novo ? novo.texto : salvo;
+
+  function trocaChave(v) {
+    setChave(v);
+    setNovo(null);
+    setErro("");
+  }
+
+  async function gera() {
+    setGerando(true);
+    setErro("");
+    try {
+      const r = await fetch("/api/convite", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ id_edital: o.id_edital, id_startup: o.id_startup }),
+      });
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.erro || "falha");
+      setNovo(j);
+    } catch (e) {
+      setErro(e.message || "Não foi possível gerar agora.");
+    } finally {
+      setGerando(false);
+    }
+  }
+
   return (
     <>
       <p className="nota">Convite personalizado por oportunidade. A IA escreve o primeiro rascunho para a startup, com dados do edital e da startup (sem e-mail nem CNPJ). Uma pessoa revisa antes do envio.</p>
       <label className="controle">
         Startup e edital (ordem de prioridade)
-        <select value={chave} onChange={(e) => setChave(e.target.value)}>
+        <select value={chave} onChange={(e) => trocaChave(e.target.value)}>
           {top.map((x) => (
             <option key={`${x.id_edital}-${x.id_startup}`} value={`${x.id_edital}-${x.id_startup}`}>
               {String(x.prioridade).padStart(3, "0")} · {x.nome_startup} → {x.id_edital}
@@ -238,10 +268,23 @@ function Convite() {
       </label>
       <div className="duas">
         <div>
+          <button className="botao" onClick={gera} disabled={gerando || !o}>
+            {gerando ? "A IA está escrevendo..." : "Gerar um novo rascunho com IA"}
+          </button>
+          {erro && <Aviso tipo="erro">{erro}</Aviso>}
           {texto ? (
-            <div className="cartao-texto">{texto.split("\n").map((l, i) => <p key={i}>{l}</p>)}</div>
+            <>
+              <div className="cartao-texto" style={{ marginTop: 12 }}>
+                {texto.split("\n").map((l, i) => <p key={i}>{l}</p>)}
+              </div>
+              <p className="nota">
+                {novo
+                  ? `Rascunho gerado agora · origem: ${novo.origem} · ${novo.verificacao === "ok" ? "✔ cita o edital e o valor máximo" : "⚠ revisar: não cita o edital ou o valor"}`
+                  : "Rascunho salvo na última geração do projeto. Clique no botão para gerar outro."}
+              </p>
+            </>
           ) : (
-            <Aviso>Ainda não há rascunho salvo para esta escolha. Os rascunhos são gerados pelo terminal com <code>python src/bonus_ia.py</code>.</Aviso>
+            <Aviso>Ainda não há rascunho salvo para esta escolha. Clique no botão para gerar um.</Aviso>
           )}
         </div>
         {o && (
@@ -428,6 +471,7 @@ function AbaIA() {
     <>
       <h2>Usos de IA no case</h2>
       <p className="nota">A IA ajuda em cinco pontos do case. <b>Ela nunca altera a base sozinha</b>: o que ela propõe passa por verificação automática ou por aprovação de uma pessoa.</p>
+      <p className="nota"><b>Experimente:</b> gere um convite novo na aba Convites, ou faça uma pergunta em português na aba Perguntas. Os botões chamam a IA ao vivo.</p>
       <div className="subabas">
         {Object.keys(SUB).map((s) => (
           <button key={s} className={"subaba" + (s === secao ? " ativa" : "")} onClick={() => setSecao(s)}>{s}</button>
