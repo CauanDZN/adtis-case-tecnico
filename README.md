@@ -16,6 +16,10 @@ pip install -r requirements.txt
 streamlit run app.py       # painel de decisão
 ```
 
+## Testes
+
+`python -m unittest discover -s tests -v`: valida CNPJ, a fórmula da taxa e as contagens da base limpa (110 startups, 155 propostas).
+
 ## Estrutura
 
 | Caminho | Conteúdo |
@@ -68,8 +72,8 @@ Respostas às três perguntas da diretoria, com os números atuais da base:
 
 **2. Captação e conversão por edital**
 - Recurso aprovado total: **R$ 4.590.000**.
-- Taxa geral de aprovação: **34,6%** das decisões (46 aprovadas ÷ 133 decididas).
-- Por órgão: Sebrae tem a maior captação (R$ 1,60 mi, taxa de 45,7%). EMBRAPII tem a maior taxa (50%, com 14 decisões). FUNCAP tem a menor taxa entre os órgãos com volume (22,2%, com 27 decisões).
+- Taxa geral de aprovação: **36,5%** das decisões (46 aprovadas ÷ 126 decididas = aprovadas + reprovadas, conforme o enunciado).
+- Por órgão: Sebrae tem a maior captação (R$ 1,60 mi, taxa de 45,7%). EMBRAPII tem a maior taxa (50%, com 14 decisões). FUNCAP tem a menor taxa entre os órgãos com volume (24,0%, com 25 decisões).
 - Por edital, os resultados estão em `outputs/captacao_edital.csv`.
 
 **3. Oportunidades abertas e startups a incentivar**
@@ -80,12 +84,12 @@ Respostas às três perguntas da diretoria, com os números atuais da base:
 
 **4. Simulação do programa de mentoria**
 - Universo: 196 pares edital-startup com TRL de 4 a 6.
-- Com +10 pp de aprovação: recurso adicional esperado de **R$ 1,69 mi** sobre uma base esperada de R$ 5,30 mi (+32%).
+- Com +10 pp de aprovação: recurso adicional esperado de **R$ 1,69 mi** sobre uma base esperada de R$ 5,53 mi (+31%).
 - O valor X é um controle do painel (aba 4) e também o argumento de `src/analise.py`. A tabela `outputs/simulacao_mentoria.csv` traz X de 0 a 25 pp.
 
 ## Premissas (registradas conforme o enunciado)
 
-1. **Indeferida conta como reprovada** na taxa de aprovação. Propostas "Em análise" ficam fora da taxa.
+1. **Taxa de aprovação = aprovadas ÷ (aprovadas + reprovadas)**, como pede o enunciado. Propostas "Indeferida" e "Em análise" ficam fora da taxa e aparecem em colunas próprias.
 2. **Faixa de TRL esperada por estágio** (usada só no gargalo de maturidade): Ideação 1–3, Validação 3–5, Operação 4–6, Tração 6–8, Escala 7–9.
 3. **Taxa de referência por edital** só é usada com pelo menos 5 decisões. Abaixo disso, usa a do órgão e, se não houver, a geral.
 4. **Valor médio por proposta** na simulação é o valor médio aprovado do edital (ou do órgão, ou geral).

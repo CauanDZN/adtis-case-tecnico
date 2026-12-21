@@ -69,8 +69,9 @@ def perfil(startups):
 # ---------- 2. Captação ----------
 
 def captacao(parts, editais, nivel):
-    """nivel = 'orgao' ou 'edital'. Taxa = aprovadas / (aprovadas + reprovadas); 'Em análise' fica fora."""
-    g = defaultdict(lambda: {"propostas": 0, "aprovadas": 0, "reprovadas": 0,
+    """nivel = 'orgao' ou 'edital'. Taxa = aprovadas / (aprovadas + reprovadas), conforme o enunciado;
+    'Em análise' e 'Indeferida' ficam fora da taxa (contadas em colunas próprias)."""
+    g = defaultdict(lambda: {"propostas": 0, "aprovadas": 0, "reprovadas": 0, "indeferidas": 0,
                              "em_analise": 0, "valor_aprovado": 0.0, "nome": ""})
     for p in parts:
         ed = editais[p["id_edital"]]
@@ -81,8 +82,10 @@ def captacao(parts, editais, nivel):
         if p["status"] == "Aprovada":
             r["aprovadas"] += 1
             r["valor_aprovado"] += p["valor_aprovado"] or 0.0
-        elif p["status"] in ("Reprovada", "Indeferida"):
+        elif p["status"] == "Reprovada":
             r["reprovadas"] += 1
+        elif p["status"] == "Indeferida":
+            r["indeferidas"] += 1
         else:
             r["em_analise"] += 1
     linhas = []
@@ -91,7 +94,8 @@ def captacao(parts, editais, nivel):
         t = taxa(r["aprovadas"], decididas)
         linhas.append({"chave": k, "nome": r["nome"], "propostas": r["propostas"],
                        "aprovadas": r["aprovadas"], "reprovadas": r["reprovadas"],
-                       "em_analise": r["em_analise"], "decididas": decididas,
+                       "em_analise": r["em_analise"], "indeferidas": r["indeferidas"],
+                       "decididas": decididas,
                        "taxa_aprovacao": round(t, 4) if t is not None else None,
                        "valor_aprovado": round(r["valor_aprovado"], 2)})
     return sorted(linhas, key=lambda x: -x["valor_aprovado"])
@@ -102,7 +106,7 @@ def referencias(parts, editais):
     cap_e = {r["chave"]: r for r in captacao(parts, editais, "edital")}
     cap_o = {r["chave"]: r for r in captacao(parts, editais, "orgao")}
     total_aprov = sum(1 for p in parts if p["status"] == "Aprovada")
-    total_dec = sum(1 for p in parts if p["status"] in ("Aprovada", "Reprovada", "Indeferida"))
+    total_dec = sum(1 for p in parts if p["status"] in ("Aprovada", "Reprovada"))
     taxa_geral = taxa(total_aprov, total_dec)
 
     vals = defaultdict(list)

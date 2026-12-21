@@ -1,209 +1,209 @@
 ﻿id_edital,nome_edital,orgao,id_startup,nome_startup,segmento,estagio,trl,municipio,valor_maximo_projeto,taxa_referencia,nivel_taxa,valor_medio_referencia,valor_esperado,dias_ate_encerramento,trl_na_faixa_mentoria,prioridade
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,1
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST007,PediLab,Telemedicina,Escala,8,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,2
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST008,MenteTech,Telemedicina,Escala,9,Eusébio,500000.0,0.3459,geral,106744.19,172932.33,14,False,3
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST015,MediTech,Telemedicina,Tração,8,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,4
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,5
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.3459,geral,106744.19,172932.33,14,False,6
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,500000.0,0.3459,geral,106744.19,172932.33,14,False,7
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST035,NeuroHub,Telemedicina,Tração,8,Caucaia,500000.0,0.3459,geral,106744.19,172932.33,14,False,8
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,9
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,True,10
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,500000.0,0.3459,geral,106744.19,172932.33,14,True,11
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,True,12
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,True,13
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3459,geral,106744.19,172932.33,14,True,14
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3459,geral,106744.19,172932.33,14,True,15
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.3459,geral,106744.19,172932.33,14,True,16
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,17
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.3459,geral,106744.19,172932.33,14,False,18
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,500000.0,0.3459,geral,106744.19,172932.33,14,False,19
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST092,HemoSense,Biotecnologia,Tração,7,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,False,20
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,True,21
-ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3459,geral,106744.19,172932.33,14,True,22
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST004,MenteFlow,Gestão em Saúde,Operação,4,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,23
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,24
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,500000.0,0.2941,órgão,97300.0,147050.0,49,True,25
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST010,BioCare,Gestão em Saúde,Ideação,1,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,False,26
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST011,SeniorByte,Telemedicina,Validação,4,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,True,27
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,28
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,29
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST018,CardioTech,Biotecnologia,Operação,4,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,30
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,31
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST022,BioByte,Gestão em Saúde,Validação,3,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,False,32
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST023,GenLink,Biotecnologia,Operação,4,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,33
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,34
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST026,VitaLink,Saúde Digital do Paciente,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,35
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,36
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST029,PulsoHub,Fármacos e Insumos,Validação,5,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,37
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,38
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST034,ImunoByte,Telemedicina,Ideação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,39
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST036,SalusPro,Gestão em Saúde,Operação,6,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,True,40
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,41
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,42
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,43
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST041,SalusByte,Fármacos e Insumos,Ideação,2,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,False,44
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,45
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,46
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST045,ImunoSense,Gestão em Saúde,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,47
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,500000.0,0.2941,órgão,97300.0,147050.0,49,True,48
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,49
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,50
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,500000.0,0.2941,órgão,97300.0,147050.0,49,False,51
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,500000.0,0.2941,órgão,97300.0,147050.0,49,True,52
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST053,OcuMed,Gestão em Saúde,Operação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,53
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,54
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST056,GenLogic,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,False,55
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,500000.0,0.2941,órgão,97300.0,147050.0,49,True,56
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,57
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST059,ClinSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,58
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,59
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST061,OrthoHub,Saúde Digital do Paciente,Ideação,1,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,60
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,61
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST064,NeuroSense,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,62
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,63
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST066,OcuTech,Gestão em Saúde,Ideação,2,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,64
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,65
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,66
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST070,NutriLab,Gestão em Saúde,Validação,4,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,True,67
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST071,DermaSense,Gestão em Saúde,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,68
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,69
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST075,OcuLink,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,False,70
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST076,ClinLogic,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,71
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST078,OcuTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,72
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST079,DermaPro,Gestão em Saúde,Validação,4,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,73
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST085,SeniorScan,IA para Diagnóstico,Ideação,2,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,74
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST086,ClinTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,75
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST087,ImunoLogic,Telemedicina,Validação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,76
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,77
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST089,OrthoTech,Dispositivos Médicos,Validação,4,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,True,78
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST091,PulsoSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,79
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST093,OrthoByte,Telemedicina,Validação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,80
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST094,DermaLab,Saúde Digital do Paciente,Validação,3,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,False,81
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,82
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,83
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST098,ClinFlow,Dispositivos Médicos,Operação,4,Sobral,500000.0,0.2941,órgão,97300.0,147050.0,49,True,84
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,500000.0,0.2941,órgão,97300.0,147050.0,49,True,85
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,86
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,87
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST103,DermaLogic,Gestão em Saúde,Ideação,1,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,88
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,89
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST108,CardioCare,IA para Diagnóstico,Ideação,1,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,False,90
-ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.2941,órgão,97300.0,147050.0,49,True,91
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,92
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST003,ImunoTech,Biotecnologia,Operação,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,93
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST004,MenteFlow,Gestão em Saúde,Operação,4,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,94
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,95
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,500000.0,0.2222,órgão,69800.0,111100.0,46,True,96
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST011,SeniorByte,Telemedicina,Validação,4,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,True,97
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST012,MenteCare,Dispositivos Médicos,Operação,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,98
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,99
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST014,VitaHub,Telemedicina,Operação,7,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,False,100
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,101
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST017,CardioPro,Gestão em Saúde,Operação,7,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,False,102
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST018,CardioTech,Biotecnologia,Operação,4,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,103
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,104
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST022,BioByte,Gestão em Saúde,Validação,3,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,False,105
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST023,GenLink,Biotecnologia,Operação,4,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,106
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,107
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST027,NeuroSmart,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,108
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,109
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,110
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,False,111
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,112
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,False,113
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST034,ImunoByte,Telemedicina,Ideação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,114
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,115
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,116
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,117
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,118
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST041,SalusByte,Fármacos e Insumos,Ideação,2,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,False,119
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,120
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST043,NeuroTrack,Dispositivos Médicos,Operação,4,Caucaia,500000.0,0.2222,órgão,69800.0,111100.0,46,True,121
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,122
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,123
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,124
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,125
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,False,126
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,True,127
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST053,OcuMed,Gestão em Saúde,Operação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,128
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,False,129
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,130
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST056,GenLogic,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,False,131
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,True,132
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,133
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST059,ClinSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,134
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,135
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,136
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST064,NeuroSense,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,137
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,138
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST066,OcuTech,Gestão em Saúde,Ideação,2,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,139
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST067,ImunoSmart,Gestão em Saúde,Tração,7,Caucaia,500000.0,0.2222,órgão,69800.0,111100.0,46,False,140
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,141
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,142
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST070,NutriLab,Gestão em Saúde,Validação,4,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,True,143
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,144
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,False,145
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,146
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST075,OcuLink,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,False,147
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST078,OcuTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,148
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST079,DermaPro,Gestão em Saúde,Validação,4,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,149
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST082,BioHub,Biotecnologia,Ideação,2,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,False,150
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST083,OrthoSense,Dispositivos Médicos,Tração,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,151
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,500000.0,0.2222,órgão,69800.0,111100.0,46,False,152
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST085,SeniorScan,IA para Diagnóstico,Ideação,2,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,153
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST086,ClinTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,154
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST087,ImunoLogic,Telemedicina,Validação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,155
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,156
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST089,OrthoTech,Dispositivos Médicos,Validação,4,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,True,157
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST091,PulsoSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,158
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST093,OrthoByte,Telemedicina,Validação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,159
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,160
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,161
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST098,ClinFlow,Dispositivos Médicos,Operação,4,Sobral,500000.0,0.2222,órgão,69800.0,111100.0,46,True,162
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,500000.0,0.2222,órgão,69800.0,111100.0,46,True,163
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,164
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,165
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,500000.0,0.2222,órgão,69800.0,111100.0,46,False,166
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,167
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST107,PulsoFlow,Dispositivos Médicos,Tração,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,168
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,False,169
-ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.2222,órgão,69800.0,111100.0,46,True,170
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST005,OncoCare,Fármacos e Insumos,Operação,7,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,171
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,200000.0,0.2941,órgão,97300.0,58820.0,13,True,172
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,173
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,174
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST026,VitaLink,Saúde Digital do Paciente,Validação,3,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,175
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,200000.0,0.2941,órgão,97300.0,58820.0,13,True,176
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST029,PulsoHub,Fármacos e Insumos,Validação,5,Maracanaú,200000.0,0.2941,órgão,97300.0,58820.0,13,True,177
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,178
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,179
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,True,180
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,200000.0,0.2941,órgão,97300.0,58820.0,13,True,181
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,182
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,183
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,200000.0,0.2941,órgão,97300.0,58820.0,13,False,184
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST052,SalusSense,Fármacos e Insumos,Tração,8,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,False,185
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,False,186
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,200000.0,0.2941,órgão,97300.0,58820.0,13,True,187
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,True,188
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,True,189
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,True,190
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,191
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,192
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST076,ClinLogic,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,193
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST081,CardioLogic,Saúde Digital do Paciente,Operação,7,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,False,194
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,195
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST094,DermaLab,Saúde Digital do Paciente,Validação,3,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,False,196
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,197
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST096,BioSmart,Saúde Digital do Paciente,Escala,7,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,198
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,200000.0,0.2941,órgão,97300.0,58820.0,13,True,199
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,200
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,201
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,200000.0,0.2941,órgão,97300.0,58820.0,13,False,202
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST105,MenteLab,Fármacos e Insumos,Tração,8,Maracanaú,200000.0,0.2941,órgão,97300.0,58820.0,13,False,203
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,False,204
-ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.2941,órgão,97300.0,58820.0,13,True,205
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,1
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST007,PediLab,Telemedicina,Escala,8,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,2
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST008,MenteTech,Telemedicina,Escala,9,Eusébio,500000.0,0.3651,geral,106744.19,182539.68,14,False,3
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST015,MediTech,Telemedicina,Tração,8,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,4
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,5
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.3651,geral,106744.19,182539.68,14,False,6
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,500000.0,0.3651,geral,106744.19,182539.68,14,False,7
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST035,NeuroHub,Telemedicina,Tração,8,Caucaia,500000.0,0.3651,geral,106744.19,182539.68,14,False,8
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,9
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,True,10
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,500000.0,0.3651,geral,106744.19,182539.68,14,True,11
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,True,12
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,True,13
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3651,geral,106744.19,182539.68,14,True,14
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3651,geral,106744.19,182539.68,14,True,15
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.3651,geral,106744.19,182539.68,14,True,16
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,17
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.3651,geral,106744.19,182539.68,14,False,18
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,500000.0,0.3651,geral,106744.19,182539.68,14,False,19
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST092,HemoSense,Biotecnologia,Tração,7,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,False,20
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,True,21
+ED03,Conecta ICT-Empresa 2026 — Chamada 2,Fundo Privado Alfa,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3651,geral,106744.19,182539.68,14,True,22
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST004,MenteFlow,Gestão em Saúde,Operação,4,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,23
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,24
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,500000.0,0.3125,órgão,97300.0,156250.0,49,True,25
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST010,BioCare,Gestão em Saúde,Ideação,1,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,False,26
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST011,SeniorByte,Telemedicina,Validação,4,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,True,27
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,28
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,29
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST018,CardioTech,Biotecnologia,Operação,4,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,30
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,31
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST022,BioByte,Gestão em Saúde,Validação,3,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,False,32
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST023,GenLink,Biotecnologia,Operação,4,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,33
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,34
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST026,VitaLink,Saúde Digital do Paciente,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,35
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,36
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST029,PulsoHub,Fármacos e Insumos,Validação,5,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,37
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,38
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST034,ImunoByte,Telemedicina,Ideação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,39
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST036,SalusPro,Gestão em Saúde,Operação,6,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,True,40
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,41
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,42
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,43
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST041,SalusByte,Fármacos e Insumos,Ideação,2,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,False,44
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,45
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,46
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST045,ImunoSense,Gestão em Saúde,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,47
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,500000.0,0.3125,órgão,97300.0,156250.0,49,True,48
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,49
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,50
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,500000.0,0.3125,órgão,97300.0,156250.0,49,False,51
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,500000.0,0.3125,órgão,97300.0,156250.0,49,True,52
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST053,OcuMed,Gestão em Saúde,Operação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,53
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,54
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST056,GenLogic,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,False,55
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,500000.0,0.3125,órgão,97300.0,156250.0,49,True,56
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,57
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST059,ClinSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,58
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,59
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST061,OrthoHub,Saúde Digital do Paciente,Ideação,1,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,60
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,61
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST064,NeuroSense,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,62
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,63
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST066,OcuTech,Gestão em Saúde,Ideação,2,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,64
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,65
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,66
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST070,NutriLab,Gestão em Saúde,Validação,4,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,True,67
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST071,DermaSense,Gestão em Saúde,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,68
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,69
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST075,OcuLink,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,False,70
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST076,ClinLogic,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,71
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST078,OcuTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,72
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST079,DermaPro,Gestão em Saúde,Validação,4,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,73
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST085,SeniorScan,IA para Diagnóstico,Ideação,2,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,74
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST086,ClinTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,75
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST087,ImunoLogic,Telemedicina,Validação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,76
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,77
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST089,OrthoTech,Dispositivos Médicos,Validação,4,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,True,78
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST091,PulsoSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,79
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST093,OrthoByte,Telemedicina,Validação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,80
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST094,DermaLab,Saúde Digital do Paciente,Validação,3,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,False,81
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,82
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,83
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST098,ClinFlow,Dispositivos Médicos,Operação,4,Sobral,500000.0,0.3125,órgão,97300.0,156250.0,49,True,84
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,500000.0,0.3125,órgão,97300.0,156250.0,49,True,85
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,86
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,87
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST103,DermaLogic,Gestão em Saúde,Ideação,1,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,88
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,89
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST108,CardioCare,IA para Diagnóstico,Ideação,1,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,False,90
+ED01,Pesquisa Aplicada em Saúde 2026 — Chamada 1,BNB,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.3125,órgão,97300.0,156250.0,49,True,91
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,92
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST003,ImunoTech,Biotecnologia,Operação,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,93
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST004,MenteFlow,Gestão em Saúde,Operação,4,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,94
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,95
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,500000.0,0.24,órgão,69800.0,120000.0,46,True,96
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST011,SeniorByte,Telemedicina,Validação,4,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,True,97
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST012,MenteCare,Dispositivos Médicos,Operação,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,98
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,99
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST014,VitaHub,Telemedicina,Operação,7,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,False,100
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,101
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST017,CardioPro,Gestão em Saúde,Operação,7,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,False,102
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST018,CardioTech,Biotecnologia,Operação,4,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,103
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,104
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST022,BioByte,Gestão em Saúde,Validação,3,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,False,105
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST023,GenLink,Biotecnologia,Operação,4,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,106
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,107
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST027,NeuroSmart,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,108
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,109
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,110
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,False,111
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,112
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,False,113
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST034,ImunoByte,Telemedicina,Ideação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,114
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,115
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,116
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,117
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,118
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST041,SalusByte,Fármacos e Insumos,Ideação,2,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,False,119
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,120
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST043,NeuroTrack,Dispositivos Médicos,Operação,4,Caucaia,500000.0,0.24,órgão,69800.0,120000.0,46,True,121
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,122
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,123
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,124
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,125
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,False,126
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,True,127
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST053,OcuMed,Gestão em Saúde,Operação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,128
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,False,129
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,130
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST056,GenLogic,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,False,131
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,True,132
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,133
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST059,ClinSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,134
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,135
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,136
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST064,NeuroSense,Dispositivos Médicos,Validação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,137
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,138
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST066,OcuTech,Gestão em Saúde,Ideação,2,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,139
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST067,ImunoSmart,Gestão em Saúde,Tração,7,Caucaia,500000.0,0.24,órgão,69800.0,120000.0,46,False,140
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,141
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,142
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST070,NutriLab,Gestão em Saúde,Validação,4,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,True,143
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,144
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,False,145
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,146
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST075,OcuLink,Dispositivos Médicos,Validação,3,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,False,147
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST078,OcuTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,148
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST079,DermaPro,Gestão em Saúde,Validação,4,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,149
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST082,BioHub,Biotecnologia,Ideação,2,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,False,150
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST083,OrthoSense,Dispositivos Médicos,Tração,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,151
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,500000.0,0.24,órgão,69800.0,120000.0,46,False,152
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST085,SeniorScan,IA para Diagnóstico,Ideação,2,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,153
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST086,ClinTrack,Telemedicina,Validação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,154
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST087,ImunoLogic,Telemedicina,Validação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,155
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,156
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST089,OrthoTech,Dispositivos Médicos,Validação,4,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,True,157
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST091,PulsoSense,Biotecnologia,Ideação,3,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,158
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST093,OrthoByte,Telemedicina,Validação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,159
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,160
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,161
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST098,ClinFlow,Dispositivos Médicos,Operação,4,Sobral,500000.0,0.24,órgão,69800.0,120000.0,46,True,162
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,500000.0,0.24,órgão,69800.0,120000.0,46,True,163
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,164
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,165
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,500000.0,0.24,órgão,69800.0,120000.0,46,False,166
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,167
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST107,PulsoFlow,Dispositivos Médicos,Tração,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,168
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,False,169
+ED07,Saúde 4.0 2026 — Chamada 3,FUNCAP,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,500000.0,0.24,órgão,69800.0,120000.0,46,True,170
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST005,OncoCare,Fármacos e Insumos,Operação,7,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,171
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST006,OcuSense,Saúde Digital do Paciente,Operação,4,Maracanaú,200000.0,0.3125,órgão,97300.0,62500.0,13,True,172
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,173
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST021,OcuHub,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,174
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST026,VitaLink,Saúde Digital do Paciente,Validação,3,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,175
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST028,PneumoTech,Saúde Digital do Paciente,Operação,4,Maracanaú,200000.0,0.3125,órgão,97300.0,62500.0,13,True,176
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST029,PulsoHub,Fármacos e Insumos,Validação,5,Maracanaú,200000.0,0.3125,órgão,97300.0,62500.0,13,True,177
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST032,MediSense,Saúde Digital do Paciente,Operação,4,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,178
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST037,OrthoScan,IA para Diagnóstico,Ideação,3,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,179
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,True,180
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,200000.0,0.3125,órgão,97300.0,62500.0,13,True,181
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,182
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,183
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST050,SeniorTech,Saúde Digital do Paciente,Validação,3,Juazeiro do Norte,200000.0,0.3125,órgão,97300.0,62500.0,13,False,184
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST052,SalusSense,Fármacos e Insumos,Tração,8,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,False,185
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,False,186
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST057,PulsoSmart,Saúde Digital do Paciente,Validação,4,Juazeiro do Norte,200000.0,0.3125,órgão,97300.0,62500.0,13,True,187
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,True,188
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,True,189
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,True,190
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,191
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST074,DermaLink,Saúde Digital do Paciente,Operação,4,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,192
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST076,ClinLogic,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,193
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST081,CardioLogic,Saúde Digital do Paciente,Operação,7,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,False,194
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST088,NutriCare,Saúde Digital do Paciente,Tração,6,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,195
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST094,DermaLab,Saúde Digital do Paciente,Validação,3,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,False,196
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,197
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST096,BioSmart,Saúde Digital do Paciente,Escala,7,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,198
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,200000.0,0.3125,órgão,97300.0,62500.0,13,True,199
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,200
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,201
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,200000.0,0.3125,órgão,97300.0,62500.0,13,False,202
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST105,MenteLab,Fármacos e Insumos,Tração,8,Maracanaú,200000.0,0.3125,órgão,97300.0,62500.0,13,False,203
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,False,204
+ED02,Escala Healthtech 2026 — Chamada 3,BNB,ST110,SalusScan,Fármacos e Insumos,Validação,4,Fortaleza,200000.0,0.3125,órgão,97300.0,62500.0,13,True,205
 ED06,Escala Healthtech 2027 — Chamada 2,SDE-CE,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,150000.0,0.3333,órgão,217000.0,49995.0,25,True,206
 ED06,Escala Healthtech 2027 — Chamada 2,SDE-CE,ST011,SeniorByte,Telemedicina,Validação,4,Sobral,150000.0,0.3333,órgão,217000.0,49995.0,25,True,207
 ED06,Escala Healthtech 2027 — Chamada 2,SDE-CE,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,150000.0,0.3333,órgão,217000.0,49995.0,25,True,208
@@ -279,55 +279,55 @@ ED05,Pesquisa Aplicada em Saúde 2026 — Chamada 2,EMBRAPII,ST100,VitaByte,Fár
 ED05,Pesquisa Aplicada em Saúde 2026 — Chamada 2,EMBRAPII,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,50000.0,0.5,órgão,63428.57,25000.0,40,True,278
 ED05,Pesquisa Aplicada em Saúde 2026 — Chamada 2,EMBRAPII,ST103,DermaLogic,Gestão em Saúde,Ideação,1,Fortaleza,50000.0,0.5,órgão,63428.57,25000.0,40,False,279
 ED05,Pesquisa Aplicada em Saúde 2026 — Chamada 2,EMBRAPII,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,50000.0,0.5,órgão,63428.57,25000.0,40,True,280
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,281
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST003,ImunoTech,Biotecnologia,Operação,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,282
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST007,PediLab,Telemedicina,Escala,8,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,283
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST008,MenteTech,Telemedicina,Escala,9,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,False,284
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,50000.0,0.2222,órgão,69800.0,11110.0,21,True,285
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST012,MenteCare,Dispositivos Médicos,Operação,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,286
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,287
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST014,VitaHub,Telemedicina,Operação,7,Sobral,50000.0,0.2222,órgão,69800.0,11110.0,21,False,288
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST015,MediTech,Telemedicina,Tração,8,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,289
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,290
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST017,CardioPro,Gestão em Saúde,Operação,7,Sobral,50000.0,0.2222,órgão,69800.0,11110.0,21,False,291
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,292
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,293
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,50000.0,0.2222,órgão,69800.0,11110.0,21,False,294
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,50000.0,0.2222,órgão,69800.0,11110.0,21,False,295
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST035,NeuroHub,Telemedicina,Tração,8,Caucaia,50000.0,0.2222,órgão,69800.0,11110.0,21,False,296
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,297
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,298
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,299
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,50000.0,0.2222,órgão,69800.0,11110.0,21,True,300
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,301
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST045,ImunoSense,Gestão em Saúde,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,302
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,50000.0,0.2222,órgão,69800.0,11110.0,21,True,303
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,304
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,305
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,306
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,50000.0,0.2222,órgão,69800.0,11110.0,21,True,307
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST052,SalusSense,Fármacos e Insumos,Tração,8,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,False,308
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,False,309
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,310
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,311
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,312
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,313
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,314
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST067,ImunoSmart,Gestão em Saúde,Tração,7,Caucaia,50000.0,0.2222,órgão,69800.0,11110.0,21,False,315
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,316
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,317
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,318
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,50000.0,0.2222,órgão,69800.0,11110.0,21,False,319
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST083,OrthoSense,Dispositivos Médicos,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,320
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,50000.0,0.2222,órgão,69800.0,11110.0,21,False,321
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST092,HemoSense,Biotecnologia,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,322
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,323
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,324
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,50000.0,0.2222,órgão,69800.0,11110.0,21,True,325
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,326
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,327
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,50000.0,0.2222,órgão,69800.0,11110.0,21,False,328
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,True,329
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST106,DermaTrack,Saúde Digital do Paciente,Escala,8,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,330
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST107,PulsoFlow,Dispositivos Médicos,Tração,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,331
-ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,50000.0,0.2222,órgão,69800.0,11110.0,21,False,332
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST001,ImunoScan,Telemedicina,Escala,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,281
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST003,ImunoTech,Biotecnologia,Operação,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,282
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST007,PediLab,Telemedicina,Escala,8,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,283
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST008,MenteTech,Telemedicina,Escala,9,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,False,284
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST009,PulsoByte,IA para Diagnóstico,Operação,5,Caucaia,50000.0,0.24,órgão,69800.0,12000.0,21,True,285
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST012,MenteCare,Dispositivos Médicos,Operação,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,286
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST013,PneumoTrack,Dispositivos Médicos,Operação,5,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,287
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST014,VitaHub,Telemedicina,Operação,7,Sobral,50000.0,0.24,órgão,69800.0,12000.0,21,False,288
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST015,MediTech,Telemedicina,Tração,8,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,289
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST016,OncoPro,Fármacos e Insumos,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,290
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST017,CardioPro,Gestão em Saúde,Operação,7,Sobral,50000.0,0.24,órgão,69800.0,12000.0,21,False,291
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST025,ClinScan,Telemedicina,Validação,5,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,292
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST030,ClinPro,IA para Diagnóstico,Operação,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,293
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST031,MediByte,Biotecnologia,Tração,7,Juazeiro do Norte,50000.0,0.24,órgão,69800.0,12000.0,21,False,294
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST033,ImunoCare,Telemedicina,Operação,7,Juazeiro do Norte,50000.0,0.24,órgão,69800.0,12000.0,21,False,295
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST035,NeuroHub,Telemedicina,Tração,8,Caucaia,50000.0,0.24,órgão,69800.0,12000.0,21,False,296
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST038,NeuroFlow,Biotecnologia,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,297
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST039,NutriLink,Fármacos e Insumos,Validação,5,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,298
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST040,PneumoMed,Biotecnologia,Operação,5,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,299
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST042,GenTrack,Dispositivos Médicos,Tração,6,Maracanaú,50000.0,0.24,órgão,69800.0,12000.0,21,True,300
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST044,MenteMed,Biotecnologia,Operação,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,301
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST045,ImunoSense,Gestão em Saúde,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,302
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST046,NeuroPro,IA para Diagnóstico,Operação,6,Juazeiro do Norte,50000.0,0.24,órgão,69800.0,12000.0,21,True,303
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST047,NutriPro,Dispositivos Médicos,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,304
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST048,ClinMed,Saúde Digital do Paciente,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,305
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST049,SeniorFlow,Saúde Digital do Paciente,Validação,5,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,306
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST051,GenHub,Biotecnologia,Operação,5,Maracanaú,50000.0,0.24,órgão,69800.0,12000.0,21,True,307
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST052,SalusSense,Fármacos e Insumos,Tração,8,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,False,308
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST054,OrthoCare,Fármacos e Insumos,Operação,7,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,False,309
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST055,SeniorSense,Biotecnologia,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,310
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST058,GenMed,Telemedicina,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,311
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST060,DermaScan,Saúde Digital do Paciente,Tração,6,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,312
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST062,BioLink,IA para Diagnóstico,Tração,6,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,313
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST065,ImunoMed,IA para Diagnóstico,Tração,6,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,314
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST067,ImunoSmart,Gestão em Saúde,Tração,7,Caucaia,50000.0,0.24,órgão,69800.0,12000.0,21,False,315
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST068,GenCare,Fármacos e Insumos,Operação,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,316
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST069,MediTrack,Biotecnologia,Tração,6,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,317
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST072,NutriLogic,IA para Diagnóstico,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,318
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST073,VitaScan,Biotecnologia,Tração,7,Juazeiro do Norte,50000.0,0.24,órgão,69800.0,12000.0,21,False,319
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST083,OrthoSense,Dispositivos Médicos,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,320
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST084,PulsoTech,Biotecnologia,Tração,7,Maracanaú,50000.0,0.24,órgão,69800.0,12000.0,21,False,321
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST092,HemoSense,Biotecnologia,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,322
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST095,NeuroLab,IA para Diagnóstico,Tração,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,323
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST097,HemoFlow,Telemedicina,Operação,5,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,324
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST099,HemoLink,IA para Diagnóstico,Operação,5,Eusébio,50000.0,0.24,órgão,69800.0,12000.0,21,True,325
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST100,VitaByte,Fármacos e Insumos,Operação,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,326
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST101,OncoHub,Saúde Digital do Paciente,Validação,5,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,327
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST102,OncoByte,Saúde Digital do Paciente,Operação,7,Juazeiro do Norte,50000.0,0.24,órgão,69800.0,12000.0,21,False,328
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST104,OrthoSmart,Biotecnologia,Operação,6,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,True,329
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST106,DermaTrack,Saúde Digital do Paciente,Escala,8,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,330
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST107,PulsoFlow,Dispositivos Médicos,Tração,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,331
+ED04,Aceleração DISEC 2026 — Chamada 3,FUNCAP,ST109,VitaSmart,Saúde Digital do Paciente,Operação,7,Fortaleza,50000.0,0.24,órgão,69800.0,12000.0,21,False,332

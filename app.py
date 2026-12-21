@@ -45,6 +45,7 @@ COL_CAPTACAO = {
     "propostas": st.column_config.NumberColumn("Propostas"),
     "aprovadas": st.column_config.NumberColumn("Aprovadas"),
     "reprovadas": st.column_config.NumberColumn("Reprovadas"),
+    "indeferidas": st.column_config.NumberColumn("Indeferidas"),
     "em_analise": st.column_config.NumberColumn("Em análise"),
     "taxa_aprovacao": st.column_config.ProgressColumn(
         "Taxa de aprovação", format="percent", min_value=0, max_value=1),
@@ -140,7 +141,7 @@ with tab2:
     st.subheader("Recurso captado e taxa de aprovação")
     df_o = pd.DataFrame(cap_o)
     st.markdown("**Por órgão de fomento**")
-    st.dataframe(df_o[["nome", "propostas", "aprovadas", "reprovadas", "em_analise",
+    st.dataframe(df_o[["nome", "propostas", "aprovadas", "reprovadas", "indeferidas", "em_analise",
                        "taxa_aprovacao", "valor_aprovado"]], hide_index=True, width='stretch',
                  column_config=COL_CAPTACAO)
     st.bar_chart(df_o.set_index("nome")["valor_aprovado"])
@@ -150,7 +151,7 @@ with tab2:
                                 "em_analise", "taxa_aprovacao", "valor_aprovado"]]
     st.dataframe(df_e, hide_index=True, width='stretch',
                  column_config={**COL_CAPTACAO, "chave": "Edital", "nome": "Nome do edital"})
-    st.caption("Taxa = aprovadas ÷ (aprovadas + reprovadas + indeferidas). 'Em análise' fica fora. "
+    st.caption("Taxa = aprovadas ÷ (aprovadas + reprovadas), como pede o enunciado. 'Em análise' e 'Indeferida' ficam fora. "
                "Sem decisões, a taxa aparece vazia.")
 
 # ---------- 3. Oportunidades ----------

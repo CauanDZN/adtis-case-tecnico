@@ -34,7 +34,7 @@ Slides em PDF, até 6. Abaixo, o conteúdo de cada um, com os números já calcu
 ## Slide 5 — Métrica principal de sucesso
 - **Métrica principal:** recurso aprovado por startup ativa no DISEC, por ano.
 - **Métricas de apoio:** taxa de aprovação das propostas apoiadas pela mentoria; tempo entre abertura do edital e submissão; percentual de cadastros válidos (CNPJ, TRL, segmento).
-- **Meta sugerida para 12 meses:** dobrar a taxa de aprovação nas propostas apoiadas em relação à base de 34,6% do histórico. [Confirmar a meta com a diretoria.]
+- **Meta sugerida para 12 meses:** dobrar a taxa de aprovação nas propostas apoiadas em relação à base de 36,5% do histórico. [Confirmar a meta com a diretoria.]
 
 ## Slide 6 — Próximos passos (primeiros 90 dias)
 - **Dias 1–30:** validar o problema com 5 a 8 entrevistas (gestão, analistas e startups); acertar a fonte oficial de cadastro; corrigir a base com a equipe.
