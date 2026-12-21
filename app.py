@@ -3,6 +3,7 @@
 Pré-requisito: rodar `python src/etl.py` (gera db/adtis.sqlite).
 Execução:      streamlit run app.py
 """
+import os
 import pathlib
 import sys
 
@@ -12,15 +13,16 @@ import streamlit as st
 RAIZ = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(RAIZ / "src"))
 import analise as A  # noqa: E402
+import bonus_ia as B  # noqa: E402
 
-st.set_page_config(page_title="Radar DISEC · Fomento", page_icon="🧭", layout="wide")
+st.set_page_config(page_title="Radar DISEC · ADTIS", page_icon=None, layout="wide")
 
 st.markdown(
     """
     <style>
     .block-container {padding-top: 2rem; padding-bottom: 3rem; max-width: 1280px;}
     .hero {
-        background: linear-gradient(135deg, #0e3b43 0%, #1f7a7a 60%, #4fb3a9 100%);
+        background: linear-gradient(120deg, #07384f 0%, #0b5b6e 55%, #0f8a6a 100%);
         border-radius: 18px; padding: 28px 32px; margin-bottom: 18px; color: #fff;
     }
     .hero h1 {color: #fff; margin: 0 0 6px 0; font-size: 2.1rem; letter-spacing: -0.5px;}
@@ -30,8 +32,8 @@ st.markdown(
         padding: 16px 18px; box-shadow: 0 1px 3px rgba(14,59,67,.06);
     }
     .kpi .rotulo {font-size: .78rem; text-transform: uppercase; letter-spacing: .6px; color: #5b7478;}
-    .kpi .valor {font-size: 1.7rem; font-weight: 700; color: #0e3b43; margin-top: 4px;}
-    .secao-titulo {font-size: 1.25rem; font-weight: 700; color: #0e3b43; margin: 6px 0 4px 0;}
+    .kpi .valor {font-size: 1.7rem; font-weight: 700; color: #07384f; margin-top: 4px;}
+    .secao-titulo {font-size: 1.25rem; font-weight: 700; color: #07384f; margin: 6px 0 4px 0;}
     .rodape {color: #6b7f82; font-size: .8rem; margin-top: 28px; text-align: center;}
     </style>
     """,
@@ -81,6 +83,7 @@ cap_o = A.captacao(parts, editais, "orgao")
 cap_e = A.captacao(parts, editais, "edital")
 opps = A.oportunidades(startups, editais, parts, ref)
 
+st.image(str(RAIZ / "assets" / "logo_adtis.png"), width=280)
 st.markdown(
     f"""
     <div class="hero">
@@ -110,7 +113,8 @@ for col, (rotulo, valor) in zip(st.columns(4), kpis):
     )
 st.write("")
 
-tab1, tab2, tab3, tab4 = st.tabs(["1 · Perfil", "2 · Captação", "3 · Oportunidades", "4 · Simulação"])
+tab1, tab2, tab3, tab4, tab5 = st.tabs(
+    ["1 · Perfil", "2 · Captação", "3 · Oportunidades", "4 · Simulação", "5 · Bônus IA"])
 
 # ---------- 1. Perfil ----------
 with tab1:
@@ -181,6 +185,61 @@ with tab4:
     st.line_chart(curva[["recurso_esperado_com_mentoria"]])
     st.caption("Premissas: taxa de base do edital (com pelo menos 5 decisões; senão do órgão ou geral); "
                "valor médio aprovado do edital como valor por proposta; teto de 100% na taxa.")
+
+# ---------- 5. Bônus IA ----------
+with tab5:
+    st.subheader("Bônus: convites gerados com IA")
+    st.markdown(
+        "Fluxo: **fatos do edital e da startup** → **prompt** (sem e-mail nem CNPJ) → "
+        "**Gemini** gera o rascunho → **conferência automática** (cita o edital e o valor máximo). "
+        "Um humano revisa antes de qualquer envio."
+    )
+    chave_ok = bool(os.environ.get("GEMINI_API_KEY"))
+    if chave_ok:
+        st.success("Chave da API configurada: é possível gerar um convite novo ao vivo.")
+    else:
+        st.info("Chave da API não configurada neste ambiente. Os convites abaixo foram gerados "
+                "antes com o Gemini (ver cabeçalho de cada um).")
+
+    if df_op.empty:
+        st.info("Sem oportunidades abertas para gerar convites.")
+    else:
+        top = df_op.sort_values("prioridade").head(30).copy()
+        rotulos = {
+            f"{r.prioridade:03d} · {r.nome_startup} → {r.id_edital}": r._asdict()
+            for r in top.itertuples(index=False)
+        }
+        escolha = st.selectbox("Escolha uma oportunidade (ordem de prioridade)", list(rotulos))
+        oportunidade = {k: (v.item() if hasattr(v, "item") else v) for k, v in rotulos[escolha].items()}
+
+        col_fatos, col_texto = st.columns([1, 1])
+        with col_fatos:
+            st.markdown("**1 · Fatos enviados ao modelo**")
+            st.code(B.monta_prompt(oportunidade), language="json")
+        with col_texto:
+            st.markdown("**2 · Rascunho**")
+            if st.button("Gerar convite com IA agora", disabled=not chave_ok):
+                with st.spinner("Gerando com o Gemini..."):
+                    texto, origem = B.chama_modelo(B.monta_prompt(oportunidade))
+                if texto:
+                    ok = B.confere(texto, oportunidade)
+                    st.caption(f"origem: {origem} · verificação: {'ok' if ok else 'revisar'}")
+                    st.write(texto)
+                else:
+                    st.warning(f"Não foi possível gerar agora: {origem}")
+            else:
+                arquivos = sorted((RAIZ / "outputs" / "convites").glob(f"*_{oportunidade['id_edital']}_{oportunidade['id_startup']}.md"))
+                if arquivos:
+                    conteudo = arquivos[0].read_text(encoding="utf-8")
+                    linhas = [l for l in conteudo.splitlines() if not l.startswith("<!--")]
+                    st.caption(f"Arquivo: outputs/convites/{arquivos[0].name}")
+                    st.write("\n".join(linhas).strip())
+                else:
+                    st.caption("Ainda não há convite gerado para esta combinação. Use o botão ao lado (com chave configurada).")
+
+        st.caption("Premissas: o modelo só recebe fatos do edital e da startup; a instrução pede tom "
+                   "formal, até 120 palavras e uma pergunta de interesse no fim. Os rascunhos ainda "
+                   "passam por revisão humana.")
 
 st.markdown(
     '<div class="rodape">Radar DISEC · case técnico ADTIS · '
