@@ -13,8 +13,21 @@ cd "D:\Projetos\adtis-case-tecnico"
 python src/etl.py          # limpa as bases, grava db/adtis.sqlite e outputs/log_qualidade.csv
 python src/analise.py 10   # gera as tabelas de análise em outputs/ (parâmetro = pontos pp da mentoria)
 pip install -r requirements.txt
-streamlit run app.py       # painel de decisão
+streamlit run app.py       # painel de decisão (versão Streamlit)
 ```
+
+### Versão React (para publicar na Vercel)
+
+O mesmo painel existe em React + Vite, na pasta `web/`. Ele não tem servidor de dados: lê um JSON gerado pela análise.
+
+```powershell
+python src/exporta_web.py  # gera web/public/dados.json a partir da análise e das saídas de IA
+cd web
+npm install
+npm run dev                # abre o painel em http://localhost:5173
+```
+
+Publicação: na Vercel, importe o repositório e escolha `web` como Root Directory. A variável `GEMINI_API_KEY` é opcional: ela habilita o botão "Interpretar com IA" (perguntas) e "Gerar um novo rascunho com IA" (convites), ambos via funções em `web/api/`. Sem a chave, os botões ficam indisponíveis e o painel mostra as saídas já geradas. Detalhes em `web/README.md`.
 
 ## Testes
 
@@ -28,7 +41,10 @@ streamlit run app.py       # painel de decisão
 | `src/etl.py` | Limpeza, deduplicação, validação de CNPJ, log de qualidade e carga no SQLite |
 | `sql/schema.sql` | Modelo de dados (três tabelas com chaves e restrições) |
 | `src/analise.py` | Perfil, captação, oportunidades com prioridade e simulação da mentoria |
-| `app.py` | Painel Streamlit com as quatro abas do case |
+| `app.py` | Painel Streamlit com as quatro abas do case e a aba de IA |
+| `web/` | Mesmo painel em React + Vite, para publicar na Vercel |
+| `src/exporta_web.py` | Gera `web/public/dados.json` para o painel React |
+| `src/ia_recursos.py` | Cinco usos de IA: resumo, justificativas, perguntas, padronização e duplicatas |
 | `outputs/` | Tabelas geradas (CSV, com BOM para abrir acentos no Excel) |
 | `docs/` | Atividades, roteiro da proposta (Parte 3) e textos de e-mail |
 
@@ -135,7 +151,7 @@ Este projeto foi desenvolvido com apoio do assistente de IA Claude (Claude Code)
 - redigir e revisar os documentos (README, roteiro da proposta, rascunhos de e-mail);
 - conferir os resultados (testes de execução e capturas de tela do painel).
 
-O bônus usa a API do Gemini como recurso do próprio projeto: gera rascunhos de convite a partir de fatos do edital e da startup, sempre com conferência automática. As decisões de limpeza de dados, as premissas e a leitura dos resultados são de responsabilidade do candidato, que deve revisá-las e defendê-las na apresentação.
+O bônus usa a API do Gemini como recurso do próprio projeto: gera rascunhos de convite a partir de fatos do edital e da startup, sempre com conferência automática. Na versão React, a mesma API responde às perguntas em português (consulta de um catálogo fixo) e gera novos rascunhos de convite, por funções serverless que só aceitam dados do próprio case. As decisões de limpeza de dados, as premissas e a leitura dos resultados são de responsabilidade do candidato, que deve revisá-las e defendê-las na apresentação.
 
 ## Status
 
@@ -144,6 +160,7 @@ O bônus usa a API do Gemini como recurso do próprio projeto: gera rascunhos de
 | ETL e log de qualidade | Pronto (`python src/etl.py`) |
 | Análises e tabelas de saída | Pronto (`python src/analise.py`) |
 | Painel Streamlit | Pronto e publicado em https://adtis-case-tecnico.onrender.com/ (Render, plano gratuito: a primeira abertura pode demorar) |
+| Painel React (Vercel) | Pronto e publicado em https://adtis-teste-tecnico.vercel.app/ (mesmos números do Streamlit; IA ao vivo pelos botões da aba IA) |
 | Capturas de tela (3 a 5) | Feitas a partir do painel (`outputs/capturas/`) |
 | Proposta de produto (PDF, até 6 slides) | Pronta: `docs/proposta_produto.pdf` (6 slides) |
 | Bônus de IA | Pronto (`python src/bonus_ia.py`), com exemplos gerados pelo Gemini |

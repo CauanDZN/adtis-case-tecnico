@@ -330,7 +330,7 @@ function Perguntas() {
   const local = pergunta.trim()
     ? { ...interpretaOffline(pergunta, segmentos, municipios), origem: "regras locais" }
     : null;
-  const ativa = consultaIA && consultaIA.pergunta === pergunta ? consultaIA : local;
+  const ativa = carregando ? null : consultaIA && consultaIA.pergunta === pergunta ? consultaIA : local;
   const resultado = ativa ? executaConsulta(ativa, dados.oportunidades, dados.startups) : [];
 
   async function interpretaComIA() {
