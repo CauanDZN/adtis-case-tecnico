@@ -60,7 +60,7 @@ with tab1:
     col_c.markdown("**Startups por município**")
     col_c.bar_chart(sub)
     col_d.markdown("**Gargalo de maturidade (TRL vs. faixa esperada por estágio)**")
-    col_d.dataframe(pd.DataFrame(gargalo), hide_index=True, use_container_width=True)
+    col_d.dataframe(pd.DataFrame(gargalo), hide_index=True, width='stretch')
     st.caption("Faixa esperada por estágio é premissa do case (ver README). "
                "Startups sem TRL aparecem na coluna 'sem_trl'.")
 
@@ -70,13 +70,13 @@ with tab2:
     df_o = pd.DataFrame(cap_o)
     st.markdown("**Por órgão de fomento**")
     st.dataframe(df_o[["nome", "propostas", "aprovadas", "reprovadas", "em_analise",
-                       "taxa_aprovacao", "valor_aprovado"]], hide_index=True, use_container_width=True)
+                       "taxa_aprovacao", "valor_aprovado"]], hide_index=True, width='stretch')
     st.bar_chart(df_o.set_index("nome")["valor_aprovado"])
 
     st.markdown("**Por edital**")
     df_e = pd.DataFrame(cap_e)[["chave", "nome", "propostas", "aprovadas", "reprovadas",
                                 "em_analise", "taxa_aprovacao", "valor_aprovado"]]
-    st.dataframe(df_e, hide_index=True, use_container_width=True)
+    st.dataframe(df_e, hide_index=True, width='stretch')
     st.caption("Taxa = aprovadas ÷ (aprovadas + reprovadas + indeferidas). 'Em análise' fica fora. "
                "Sem decisões, a taxa aparece vazia.")
 
@@ -95,7 +95,7 @@ with tab3:
         st.dataframe(mostra[["prioridade", "id_edital", "nome_edital", "id_startup", "nome_startup",
                              "segmento", "estagio", "trl", "municipio", "valor_esperado",
                              "taxa_referencia", "nivel_taxa", "dias_ate_encerramento"]],
-                     hide_index=True, use_container_width=True)
+                     hide_index=True, width='stretch')
         st.download_button("Baixar lista (CSV)", mostra.to_csv(index=False).encode("utf-8-sig"),
                            "oportunidades_filtradas.csv", "text/csv")
 
