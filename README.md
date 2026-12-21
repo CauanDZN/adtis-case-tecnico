@@ -31,7 +31,7 @@ Publicação: na Vercel, importe o repositório e escolha `web` como Root Direct
 
 ## Testes
 
-`python -m unittest discover -s tests -v`: valida CNPJ, a fórmula da taxa e as contagens da base limpa (110 startups, 155 propostas).
+`python -m unittest discover -s tests -v`: valida CNPJ, a fórmula da taxa e as contagens da base limpa (110 startups, 155 propostas). `tests/test_ia.py` valida a conferência numérica da IA, o catálogo de consultas e o modo offline, sem chamar a API.
 
 ## Estrutura
 

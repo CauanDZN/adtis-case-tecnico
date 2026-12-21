@@ -48,7 +48,7 @@ Segue a entrega do case técnico para Coordenador(a) de Inovação, Dados e Prod
 
 1. **Código e banco de dados (Parte 1):** [link do repositório ou arquivo .zip anexado]
 2. **README** com relatório de qualidade, modelo de dados e instruções de execução: dentro do repositório ou do .zip.
-3. **Painel (Parte 2):** [link público] e capturas de tela em anexo (3 a 5).
+3. **Painel (Parte 2):** [link público] e capturas de tela em anexo (3 a 5). Há duas versões do mesmo painel, com os mesmos números: Streamlit (https://adtis-case-tecnico.onrender.com/, a primeira abertura pode levar cerca de 1 minuto) e React (https://adtis-teste-tecnico.vercel.app/). Na aba "5 · IA", é possível gerar um convite novo e fazer perguntas em português ao vivo.
 4. **Proposta de produto (Parte 3):** PDF com 6 slides em anexo.
 
 Fico à disposição para a apresentação, se a banca julgar necessário.
