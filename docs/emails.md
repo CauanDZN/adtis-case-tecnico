@@ -21,7 +21,7 @@ Cauan Victor
 
 ## 2. Dúvidas sobre o case (enviar até 22/12, 9h)
 
-**Assunto:** Dúvidas sobre o case técnico ADTIS — Cauan Victor
+**Assunto:** Dúvidas sobre o case técnico ADTIS — Francisco Cauan Victor
 
 Boa tarde,
 
@@ -40,7 +40,7 @@ Cauan Victor
 
 ## 3. Entrega do case (enviar em 24/12, até 12h)
 
-**Assunto:** Case Técnico ADTIS — Cauan Victor
+**Assunto:** Case Técnico ADTIS — Francisco Cauan Victor
 
 Boa tarde,
 
