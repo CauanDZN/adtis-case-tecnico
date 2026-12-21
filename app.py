@@ -118,7 +118,7 @@ for col, (rotulo, valor) in zip(st.columns(4), kpis):
 st.write("")
 
 tab1, tab2, tab3, tab4, tab5 = st.tabs(
-    ["1 · Perfil", "2 · Captação", "3 · Oportunidades", "4 · Simulação", "5 · Bônus IA"])
+    ["1 · Perfil", "2 · Captação", "3 · Oportunidades", "4 · Simulação", "5 · IA"])
 
 # ---------- 1. Perfil ----------
 with tab1:
@@ -190,94 +190,185 @@ with tab4:
     st.caption("Premissas: taxa de base do edital (com pelo menos 5 decisões; senão do órgão ou geral); "
                "valor médio aprovado do edital como valor por proposta; teto de 100% na taxa.")
 
-# ---------- 5. Bônus IA ----------
+# ---------- 5. IA ----------
+import csv as _csv
+import ia_recursos as IR
+
+PASTA_IA = RAIZ / "outputs" / "ia"
+
+
+def le_ia(nome):
+    arq = PASTA_IA / nome
+    if not arq.exists():
+        return []
+    with open(arq, encoding="utf-8-sig", newline="") as f:
+        return list(_csv.DictReader(f))
+
+
+chave_ok = bool(os.environ.get("GEMINI_API_KEY"))
 with tab5:
-    st.subheader("IA: convite personalizado para cada oportunidade")
+    st.subheader("Usos de IA no case")
     st.markdown(
-        "A IA escreve o **primeiro rascunho** do convite que a equipe enviaria a uma startup para um "
-        "edital aberto. Ela usa só os dados do edital e da startup, e uma pessoa revisa antes de qualquer envio."
+        "A IA ajuda em cinco pontos do case. **Ela nunca altera a base sozinha**: "
+        "o que ela propõe passa por verificação automática ou por aprovação de uma pessoa."
     )
+    if not chave_ok:
+        st.caption("Esta versão publicada mostra os resultados já gerados. "
+                   "As perguntas funcionam sem chave, com interpretação local.")
 
-    passos = st.columns(3)
-    passos[0].markdown(
-        "**1 · Reúne os fatos**\n\nEdital, órgão, valor máximo, prazo e perfil da startup. "
-        "E-mail e CNPJ ficam de fora."
-    )
-    passos[1].markdown(
-        "**2 · A IA escreve**\n\nO modelo Gemini redige um texto curto, formal, em português, "
-        "sem inventar prazos ou valores."
-    )
-    passos[2].markdown(
-        "**3 · Conferência e revisão**\n\nO sistema confere se o texto cita o edital e o valor. "
-        "Quem decide o envio é uma pessoa da equipe."
-    )
+    t_conv, t_res, t_perg, t_prio, t_padr, t_dup = st.tabs(
+        ["Convites", "Resumo", "Perguntas", "Prioridade", "Padronização", "Duplicatas"])
 
-    chave_ok = bool(os.environ.get("GEMINI_API_KEY"))
-
-    if df_op.empty:
-        st.info("Não há oportunidades abertas para gerar convites.")
-    else:
-        top = df_op.sort_values("prioridade").head(30).copy()
-        rotulos = {
-            f"{r.prioridade:03d} · {r.nome_startup} → {r.id_edital}": r._asdict()
-            for r in top.itertuples(index=False)
-        }
-        escolha = st.selectbox("Escolha uma startup e um edital (ordem de prioridade)", list(rotulos))
-        oportunidade = {k: (v.item() if hasattr(v, "item") else v) for k, v in rotulos[escolha].items()}
-
-        arquivos = sorted((RAIZ / "outputs" / "convites").glob(
-            f"*_{oportunidade['id_edital']}_{oportunidade['id_startup']}.md"))
-        texto_pronto = None
-        if arquivos:
-            linhas = [l for l in arquivos[0].read_text(encoding="utf-8").splitlines() if not l.startswith("<!--")]
-            texto_pronto = "\n".join(linhas).strip()
-
-        col_convite, col_dados = st.columns([3, 2])
-        with col_convite:
-            st.markdown("#### Rascunho do convite")
-            if st.button("Gerar um novo rascunho com IA", disabled=not chave_ok):
-                with st.spinner("A IA está escrevendo o convite..."):
-                    texto, origem = B.chama_modelo(B.monta_prompt(oportunidade))
-                if texto:
-                    texto_pronto = texto
-                    st.success("Rascunho novo gerado. Revise antes de usar.")
+    # --- Convites (bônus original) ---
+    with t_conv:
+        st.markdown(
+            "**Convite personalizado por oportunidade.** A IA escreve o primeiro rascunho para a startup. "
+            "Ela recebe só os dados do edital e da startup (sem e-mail nem CNPJ). Uma pessoa revisa antes do envio."
+        )
+        if df_op.empty:
+            st.info("Não há oportunidades abertas para gerar convites.")
+        else:
+            top = df_op.sort_values("prioridade").head(30).copy()
+            rotulos = {
+                f"{r.prioridade:03d} · {r.nome_startup} → {r.id_edital}": r._asdict()
+                for r in top.itertuples(index=False)
+            }
+            escolha = st.selectbox("Startup e edital (ordem de prioridade)", list(rotulos), key="conv_sel")
+            oportunidade = {k: (v.item() if hasattr(v, "item") else v) for k, v in rotulos[escolha].items()}
+            arquivos = sorted((RAIZ / "outputs" / "convites").glob(
+                f"*_{oportunidade['id_edital']}_{oportunidade['id_startup']}.md"))
+            texto_pronto = None
+            if arquivos:
+                linhas = [l for l in arquivos[0].read_text(encoding="utf-8").splitlines() if not l.startswith("<!--")]
+                texto_pronto = "\n".join(linhas).strip()
+            col_convite, col_dados = st.columns([3, 2])
+            with col_convite:
+                if st.button("Gerar um novo rascunho com IA", disabled=not chave_ok, key="conv_btn"):
+                    with st.spinner("A IA está escrevendo o convite..."):
+                        texto, origem = B.chama_modelo(B.monta_prompt(oportunidade))
+                    if texto:
+                        texto_pronto = texto
+                        st.success("Rascunho novo gerado. Revise antes de usar.")
+                    else:
+                        st.warning(f"Não foi possível gerar agora ({origem}). Mostrando o rascunho salvo.")
+                if texto_pronto:
+                    st.markdown(
+                        f"<div style='background:#fff;border:1px solid #e5ecec;border-left:5px solid #0f8a6a;"
+                        f"border-radius:12px;padding:18px 22px;line-height:1.6;color:#1d2f33;'>"
+                        f"{texto_pronto.replace(chr(10), '<br>')}</div>",
+                        unsafe_allow_html=True,
+                    )
+                    if B.confere(texto_pronto, oportunidade):
+                        st.caption("⚠ Revise: o texto pode não citar o edital ou o valor máximo.")
+                    else:
+                        st.caption("✔ O texto cita o edital e o valor máximo do projeto.")
                 else:
-                    st.warning(f"Não foi possível gerar agora ({origem}). Mostrando o rascunho salvo.")
-
-            if texto_pronto:
+                    st.info("Ainda não há rascunho para esta escolha.")
+            with col_dados:
+                st.markdown("**O que a IA recebeu**")
                 st.markdown(
-                    f"<div style='background:#fff;border:1px solid #e5ecec;border-left:5px solid #0f8a6a;"
-                    f"border-radius:12px;padding:18px 22px;line-height:1.6;color:#1d2f33;'>"
-                    f"{texto_pronto.replace(chr(10), '<br>')}</div>",
-                    unsafe_allow_html=True,
+                    f"- **Startup:** {oportunidade['nome_startup']}\n"
+                    f"- **Segmento:** {oportunidade['segmento']} · **Estágio:** {oportunidade['estagio']} · "
+                    f"**TRL {oportunidade['trl']}**\n"
+                    f"- **Edital:** {oportunidade['id_edital']} · {oportunidade['nome_edital']}\n"
+                    f"- **Órgão:** {oportunidade['orgao']}\n"
+                    f"- **Valor máximo:** {B.formata_valor(oportunidade['valor_maximo_projeto'])}\n"
+                    f"- **Prazo:** faltam {int(oportunidade['dias_ate_encerramento'])} dias"
                 )
-                if B.confere(texto_pronto, oportunidade):
-                    st.caption("⚠ Revise: o texto pode não citar o edital ou o valor máximo.")
-                else:
-                    st.caption("✔ O texto cita o edital e o valor máximo do projeto.")
-            else:
-                st.info("Ainda não há rascunho para esta escolha. Com a chave da API configurada, "
-                        "clique em gerar.")
+                with st.expander("Ver o texto enviado ao modelo"):
+                    st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
 
-        with col_dados:
-            st.markdown("#### O que a IA recebeu")
+    # --- Resumo executivo ---
+    with t_res:
+        st.markdown(
+            "**Resumo para a diretoria.** A IA lê os indicadores do painel e escreve 4 a 5 frases. "
+            "Cada número do texto é conferido contra os indicadores antes de aparecer."
+        )
+        resumo = le_ia("resumo_executivo.csv")
+        if resumo:
+            r0 = resumo[0]
             st.markdown(
-                f"- **Startup:** {oportunidade['nome_startup']}\n"
-                f"- **Segmento:** {oportunidade['segmento']} · **Estágio:** {oportunidade['estagio']} · "
-                f"**TRL {oportunidade['trl']}**\n"
-                f"- **Edital:** {oportunidade['id_edital']} · {oportunidade['nome_edital']}\n"
-                f"- **Órgão:** {oportunidade['orgao']}\n"
-                f"- **Valor máximo:** {B.formata_valor(oportunidade['valor_maximo_projeto'])}\n"
-                f"- **Prazo:** faltam {int(oportunidade['dias_ate_encerramento'])} dias"
-            )
-            with st.expander("Ver o texto enviado ao modelo"):
-                st.code(B.monta_prompt(oportunidade), language="json", wrap_lines=True)
+                f"<div style='background:#fff;border:1px solid #e5ecec;border-left:5px solid #07384f;"
+                f"border-radius:12px;padding:18px 22px;line-height:1.7;color:#1d2f33;font-size:1.02rem;'>"
+                f"{r0['texto']}</div>", unsafe_allow_html=True)
+            ok = r0["verificacao"] == "ok"
+            st.caption(f"{'✔ Números conferidos' if ok else '⚠ ' + r0['verificacao']} · origem: {r0['origem']}")
+        else:
+            st.info("Resumo ainda não gerado.")
 
-        if not chave_ok:
-            st.caption("Esta versão publicada mostra rascunhos já gerados. Para gerar um novo, "
-                       "é preciso configurar a chave da API.")
-        st.caption("Regras do modelo: tom formal, até 120 palavras, sem inventar dados e terminando "
-                   "com uma pergunta sobre o interesse da startup.")
+    # --- Perguntas em linguagem natural ---
+    with t_perg:
+        st.markdown(
+            "**Pergunte em português.** A IA escolhe uma consulta de uma lista fechada. "
+            "Ela não escreve SQL nem mexe nos dados. Sem chave, a pergunta é interpretada por regras simples."
+        )
+        exemplos = ("oportunidades de telemedicina · o que encerra em 10 dias · "
+                    "startups com TRL de 4 a 6 em Fortaleza · oportunidades do ED03 · top 5 prioridades")
+        st.caption(f"Exemplos: {exemplos}")
+        pergunta = st.text_input("Sua pergunta", value="startups com TRL de 4 a 6 em Fortaleza", key="perg")
+        if pergunta.strip():
+            segs = sorted({s["segmento"] for s in startups.values()})
+            ids_ed = sorted(editais)
+            if chave_ok:
+                consulta = IR.interpreta_pergunta(pergunta, segs, ids_ed)
+            else:
+                consulta = {**IR.interpreta_offline(pergunta, segs), "origem": "regras locais"}
+            lista_op = [dict(o) for o in opps]
+            lista_st = [dict(s) for s in startups.values()]
+            resultado = IR.executa_consulta(consulta, lista_op, lista_st)
+            nomes_consulta = {
+                "oportunidades_por_segmento": "oportunidades de um segmento",
+                "oportunidades_por_edital": "oportunidades de um edital",
+                "oportunidades_com_prazo": "oportunidades que encerram em breve",
+                "startups_por_faixa_trl": "startups por faixa de TRL",
+                "top_prioridade": "maior prioridade",
+            }
+            st.markdown(
+                f"**Consulta escolhida:** {nomes_consulta[consulta['consulta']]} · "
+                f"parâmetros {consulta['parametros']} · origem: {consulta['origem']}")
+            if resultado:
+                st.dataframe(pd.DataFrame(resultado).head(50), hide_index=True)
+                st.caption(f"{len(resultado)} resultado(s).")
+            else:
+                st.info("Nenhum resultado para esta consulta.")
+
+    # --- Justificativa da prioridade ---
+    with t_prio:
+        st.markdown(
+            "**Por que cada oportunidade está nesta posição.** A IA escreve uma frase por oportunidade, "
+            "usando só os fatos do ranking. Os números são conferidos."
+        )
+        just = le_ia("justificativa_prioridade.csv")
+        if just:
+            st.dataframe(pd.DataFrame(just)[["prioridade", "id_edital", "id_startup", "justificativa", "verificacao"]],
+                         hide_index=True, width="stretch")
+        else:
+            st.info("Justificativas ainda não geradas.")
+
+    # --- Padronização ---
+    with t_padr:
+        st.markdown(
+            "**Padronização de textos.** A IA agrupa grafias diferentes de segmento, município e estágio. "
+            "Nada é gravado na base: cada proposta fica como **pendente** até uma pessoa aprovar."
+        )
+        padr = le_ia("padronizacao_proposta.csv")
+        if padr:
+            st.dataframe(pd.DataFrame(padr), hide_index=True, width="stretch")
+        else:
+            st.info("Propostas de padronização ainda não geradas.")
+
+    # --- Duplicatas ---
+    with t_dup:
+        st.markdown(
+            "**Possíveis cadastros duplicados.** A IA avalia pares com nomes parecidos. "
+            "A decisão de unificar fica com a equipe, e o caso entra no relatório de qualidade."
+        )
+        dup = le_ia("duplicatas_proposta.csv")
+        if dup:
+            st.dataframe(pd.DataFrame(dup)[["nome_a", "nome_b", "similaridade", "avaliacao_ia", "motivo"]],
+                         hide_index=True, width="stretch")
+        else:
+            st.info("Análise de duplicatas ainda não gerada.")
 
 st.markdown(
     '<div class="rodape">Radar DISEC · case técnico ADTIS · '

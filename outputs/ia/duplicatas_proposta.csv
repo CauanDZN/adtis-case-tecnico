@@ -1,0 +1,21 @@
+﻿id_a,nome_a,id_b,nome_b,similaridade,avaliacao_ia,motivo,origem,status
+ST001,ImunoScan,ST003,ImunoTech,0.67,não,"Os nomes sugerem empresas distintas, embora com atuação similar.",gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST020,GenScan,0.62,não,Nao ha informacoes suficientes para confirmar a mesma titularidade.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST025,ClinScan,0.71,não,Nenhuma informação pública confirma vínculo societário entre as duas.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST033,ImunoCare,0.78,não,Nao ha informacao suficiente para confirmar se pertencem a mesma organizacao.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST045,ImunoSense,0.74,não,Os nomes indicam projetos ou produtos distintos sem confirmação pública de vinculo societário.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST067,ImunoSmart,0.74,não,Nomes semelhantes podem indicar empresas diferentes no mesmo setor.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST085,SeniorScan,0.63,não,Possuem nomes distintos e não há evidências suficientes para confirmar a mesma titularidade.,gemini (gemini-3.5-flash-lite),pendente
+ST001,ImunoScan,ST087,ImunoLogic,0.63,não,"Nomes semelhantes podem indicar homonímia, mas não há dados suficientes para confirmar que pertencem à mesma empresa.",gemini (gemini-3.5-flash-lite),pendente
+ST002,ClinHub,ST021,OcuHub,0.62,sim,Ambas utilizam o sufixo 'Hub' e possuem nomenclaturas derivadas de termos da área médica e de saúde.,gemini (gemini-3.5-flash-lite),pendente
+ST002,ClinHub,ST051,GenHub,0.62,não,Nenhuma informação pública confirma a vinculação societária.,gemini (gemini-3.5-flash-lite),pendente
+ST002,ClinHub,ST082,BioHub,0.62,não,"São nomes genéricos e comuns no setor de saúde, sem evidência pública de vínculo societário.",gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST008,MenteTech,0.67,não,Nenhum dado adicional foi fornecido para confirmar a relacao entre as startups.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST018,CardioTech,0.63,não,Os nomes indicam áreas de atuação e marcas distintas.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST028,PneumoTech,0.63,não,Possuem nomes e focos biológicos distintos.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST033,ImunoCare,0.67,não,Nomes semelhantes não comprovam que pertencem à mesma empresa.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST034,ImunoByte,0.78,não,Os nomes sugerem empresas distintas com focos semelhantes em imunologia.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST045,ImunoSense,0.63,não,Possuem nomes distintos e não há dados suficientes para confirmar vínculo.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST050,SeniorTech,0.63,sem avaliação,sem avaliação (offline),offline,pendente
+ST003,ImunoTech,ST063,OncoTech,0.71,não,Os nomes indicam empresas distintas no setor de biotecnologia.,gemini (gemini-3.5-flash-lite),pendente
+ST003,ImunoTech,ST065,ImunoMed,0.71,não,Nomes semelhantes não comprovam que pertencem à mesma empresa sem dados adicionais.,gemini (gemini-3.5-flash-lite),pendente

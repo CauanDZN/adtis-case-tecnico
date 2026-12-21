@@ -111,6 +111,22 @@ Script `src/bonus_ia.py`: gera um rascunho de convite personalizado para cada um
 - **Chave:** `GEMINI_API_KEY` em `.env` (não versionar nem incluir no `.zip` de entrega) ou no ambiente.
 - **Exemplo de saída:** `outputs/convites/001_ED03_ST001.md`, gerado pelo `gemini-3.5-flash-lite`. Revisão humana feita: um erro de digitação ("convita") foi corrigido para "convida". Os rascunhos ainda precisam de leitura antes de qualquer envio.
 
+### Outros cinco usos de IA (`src/ia_recursos.py`)
+
+Todos seguem a mesma regra: a IA propõe, a verificação automática ou uma pessoa decide. Nada altera o banco.
+
+| Uso | O que a IA faz | Verificação / limite | Saída |
+|---|---|---|---|
+| Resumo executivo | Escreve 4 a 5 frases para a diretoria a partir dos indicadores do painel | Cada número do texto é conferido contra os indicadores | `outputs/ia/resumo_executivo.csv` |
+| Justificativa da prioridade | Uma frase por oportunidade explicando a posição no ranking | Números conferidos contra valor, teto, taxa, prazo e TRL; o ranking continua sendo a regra de `src/analise.py` | `outputs/ia/justificativa_prioridade.csv` |
+| Pergunta em português (aba Perguntas) | Escolhe uma consulta de um catálogo fixo e com parâmetros validados | Sem SQL gerado; sem chave, interpreta por regras simples | exibido no painel |
+| Padronização de textos | Agrupa grafias diferentes de segmento, município e estágio | Nada é gravado: cada proposta fica **pendente** para aprovação humana | `outputs/ia/padronizacao_proposta.csv` |
+| Possíveis duplicatas | Avalia pares de nomes parecidos (ex.: "ImunoScan" / "Imunoscan") | Pares pré-filtrados por similaridade de texto; decisão humana | `outputs/ia/duplicatas_proposta.csv` |
+
+- **Sem chave:** o painel publicado mostra as saídas já geradas (`outputs/ia/`). As perguntas funcionam sem chave, por regras simples. O resumo e as justificativas usam texto fixo, marcado como `offline`.
+- **Gerar de novo:** `python src/ia_recursos.py` (usa `GEMINI_API_KEY`).
+- **Testes:** `tests/test_ia.py` cobre a conferência numérica, o catálogo de consultas e o modo offline, sem chamar a API.
+
 ## Uso de IA (declaração)
 
 Este projeto foi desenvolvido com apoio do assistente de IA Claude (Claude Code), usado para:

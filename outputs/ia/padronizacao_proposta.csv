@@ -1,0 +1,40 @@
+﻿campo,original,padronizado,origem,status
+segmento,Biotecnologia,Biotecnologia,gemini (gemini-3.5-flash-lite),pendente
+segmento,Dispositivos Medicos,Dispositivos Médicos,gemini (gemini-3.5-flash-lite),pendente
+segmento,Dispositivos Médicos,Dispositivos Médicos,gemini (gemini-3.5-flash-lite),pendente
+segmento,Farmacos e Insumos,Fármacos e Insumos,gemini (gemini-3.5-flash-lite),pendente
+segmento,Fármacos e Insumos,Fármacos e Insumos,gemini (gemini-3.5-flash-lite),pendente
+segmento,Gestão em Saúde,Gestão em Saúde,gemini (gemini-3.5-flash-lite),pendente
+segmento,IA para Diagnostico,IA para Diagnóstico,gemini (gemini-3.5-flash-lite),pendente
+segmento,IA para Diagnóstico,IA para Diagnóstico,gemini (gemini-3.5-flash-lite),pendente
+segmento,Saude Digital do Paciente,Saúde Digital do Paciente,gemini (gemini-3.5-flash-lite),pendente
+segmento,Saúde Digital do Paciente,Saúde Digital do Paciente,gemini (gemini-3.5-flash-lite),pendente
+segmento,Telemedicina,Telemedicina,gemini (gemini-3.5-flash-lite),pendente
+segmento,biotecnologia,Biotecnologia,gemini (gemini-3.5-flash-lite),pendente
+segmento,dispositivos médicos,Dispositivos Médicos,gemini (gemini-3.5-flash-lite),pendente
+segmento,fármacos e insumos,Fármacos e Insumos,gemini (gemini-3.5-flash-lite),pendente
+segmento,gestão em saúde,Gestão em Saúde,gemini (gemini-3.5-flash-lite),pendente
+segmento,ia para diagnóstico,IA para Diagnóstico,gemini (gemini-3.5-flash-lite),pendente
+segmento,saúde digital do paciente,Saúde Digital do Paciente,gemini (gemini-3.5-flash-lite),pendente
+municipio,Caucaia,Caucaia,gemini (gemini-3.5-flash-lite),pendente
+municipio,Eusebio,Eusébio,gemini (gemini-3.5-flash-lite),pendente
+municipio,Eusébio,Eusébio,gemini (gemini-3.5-flash-lite),pendente
+municipio,FORTALEZA,Fortaleza,gemini (gemini-3.5-flash-lite),pendente
+municipio,Fortaleza,Fortaleza,gemini (gemini-3.5-flash-lite),pendente
+municipio,Fortaleza - CE,Fortaleza,gemini (gemini-3.5-flash-lite),pendente
+municipio,Juazeiro do Norte,Juazeiro do Norte,gemini (gemini-3.5-flash-lite),pendente
+municipio,Maracanaú,Maracanaú,gemini (gemini-3.5-flash-lite),pendente
+municipio,Sobral,Sobral,gemini (gemini-3.5-flash-lite),pendente
+municipio,fortaleza,Fortaleza,gemini (gemini-3.5-flash-lite),pendente
+estagio,Escala,Escala,gemini (gemini-3.5-flash-lite),pendente
+estagio,IDEAÇÃO,Ideação,gemini (gemini-3.5-flash-lite),pendente
+estagio,Ideação,Ideação,gemini (gemini-3.5-flash-lite),pendente
+estagio,OPERAÇÃO,Operação,gemini (gemini-3.5-flash-lite),pendente
+estagio,Operação,Operação,gemini (gemini-3.5-flash-lite),pendente
+estagio,TRAÇÃO,Tração,gemini (gemini-3.5-flash-lite),pendente
+estagio,Tração,Tração,gemini (gemini-3.5-flash-lite),pendente
+estagio,Validação,Validação,gemini (gemini-3.5-flash-lite),pendente
+estagio,ideacao,Ideação,gemini (gemini-3.5-flash-lite),pendente
+estagio,operacao,Operação,gemini (gemini-3.5-flash-lite),pendente
+estagio,tracao,Tração,gemini (gemini-3.5-flash-lite),pendente
+estagio,validacao,Validação,gemini (gemini-3.5-flash-lite),pendente
